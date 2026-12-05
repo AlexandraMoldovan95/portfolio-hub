@@ -13,10 +13,12 @@
 <meta property="og:image" content="https://alexandra-moldovan.netlify.app/images/document-embedding-studio-og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Document Embedding Studio demo: a walkthrough with three sample documents, starting at step 1, “Upload a document”">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Document Embedding Studio - Alexandra Moldovan">
 <meta name="twitter:description" content="Search your own documents by meaning and get answers that list the passages they came from. The files are prepared on your own computer.">
 <meta name="twitter:image" content="https://alexandra-moldovan.netlify.app/images/document-embedding-studio-og.jpg">
+<meta name="twitter:image:alt" content="The Document Embedding Studio demo: a walkthrough with three sample documents, starting at step 1, “Upload a document”">
 <link rel="canonical" href="https://alexandra-moldovan.netlify.app/projects/document-embedding-studio.html">
 
 <script src="../theme-init.js"></script>
@@ -154,7 +156,9 @@
         <p>
           In the optional chat, the best-matching passages go to the AI service you choose (OpenAI,
           Anthropic or Gemini), with the instruction to answer only from them. The passages are
-          listed under the answer. You bring your own key, and it stays in that browser tab.
+          listed under the answer. You bring your own key, and it stays in that browser tab. This
+          pattern is called RAG (retrieval-augmented generation): the AI answers from passages found
+          in your own files, not from memory.
         </p>
       </div>
 
@@ -202,6 +206,7 @@
         </p>
       </div>
       <div class="stack-row">
+        <span class="chip">RAG</span>
         <span class="chip">FastAPI / Python</span>
         <span class="chip">Next.js / TypeScript</span>
         <span class="chip">ChromaDB</span>
