@@ -7,3 +7,8 @@
     X-Frame-Options = "DENY"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+    # Everything the site uses comes from the site itself: its scripts, styles, fonts and pictures.
+    # No inline scripts or style="" attributes (the CV's styles are in cv/cv.css), so nothing
+    # needs 'unsafe-inline'. frame-ancestors 'none' does what X-Frame-Options does, for newer browsers.
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=()"

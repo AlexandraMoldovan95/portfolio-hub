@@ -827,6 +827,12 @@ html.zoom-open { overflow: hidden; }
 
 .next-project { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .next-project .btn-ghost { white-space: nowrap; }
+/* These four used to be style="" attributes in the pages; as classes they pass the site's
+   Content-Security-Policy (style-src 'self', netlify.toml). */
+.next-project .back-link { margin: 0; }
+.identity-row h1 { margin: 0; }
+.contact-email { margin: 0; font-size: 0.93rem; color: var(--text); }
+.project-row-media img.pos-left { object-position: left center; }
 .continue-row { display: flex; justify-content: flex-end; margin-bottom: 14px; }
 .continue-row .btn-ghost { white-space: nowrap; }
 /* On phones a long project name doesn't fit on one line ("← Back to the end: Halvorsen & Reyes

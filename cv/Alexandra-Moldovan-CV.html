@@ -11,65 +11,7 @@
 <title>Alexandra Moldovan - CV</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<style>
-  /* Static (non-variable) Space Grotesk files, so the PDF embeds a normal TrueType font that
-     applicant tracking systems read like Arial. A variable font would be embedded as Type3. */
-  @font-face { font-family: "Space Grotesk CV"; font-weight: 700; src: url("SpaceGrotesk-700-latin.woff") format("woff"); }
-  @page { size: A4; margin: 16mm 18mm; }
-  * { box-sizing: border-box; }
-  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  body {
-    position: relative;   /* the photo is placed against the body, so the header stays first in the PDF's text */
-    margin: 0;
-    font-family: Arial, "Liberation Sans", Helvetica, sans-serif;
-    font-size: 9.5pt;
-    line-height: 1.39;
-    color: #222;
-  }
-  @media screen {
-    body { max-width: 210mm; margin: 0 auto; padding: 16mm 18mm; background: #fff; }
-    body .photo { top: calc(16mm + 2px); right: 18mm; }
-  }
-
-  /* ---- header ---- */
-  header { padding: 0 84px 9px 0; }
-  .photo { position: absolute; top: 2px; right: 0; width: 68px; height: 68px; border-radius: 50%; object-fit: cover; }
-  h1 { margin: 0; font-family: "Space Grotesk CV", Arial, sans-serif; font-size: 22pt; line-height: 1.35; letter-spacing: -0.015em; color: #161616; }
-  .subtitle { margin: 2px 0 10px; font-size: 11.2pt; font-weight: bold; line-height: 1.3; letter-spacing: -0.003em; color: #2e6e62; }
-  .contact { display: grid; grid-template-columns: 309px 1fr; row-gap: 2px; margin: 0; font-size: 8.8pt; line-height: 16px; }
-  .contact div { margin: 0; }
-  .label { margin-right: 5px; font-size: 7.8pt; line-height: 1; font-weight: bold; letter-spacing: 0.06em; color: #2e6e62; }
-
-  /* ---- sections ---- */
-  h2 {
-    margin: 14px 0 7px;
-    padding-bottom: 5px;
-    border-bottom: 1px solid #2e6e62;
-    font-family: "Space Grotesk CV", Arial, sans-serif;
-    font-size: 10.3pt;
-    line-height: 1.3;
-    letter-spacing: 0.05em;
-    color: #161616;
-  }
-  p { margin: 0; }
-  .summary-link { margin-top: 4px; font-size: 8.9pt; }
-  .summary-link b, .skills b, .edu b { color: #161616; }
-  .skills { margin-top: -2px; }
-  .skills p { margin-bottom: 5px; }
-
-  /* ---- entries ---- */
-  .entry { margin-bottom: 9px; break-inside: avoid; }
-  .entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
-  .entry-head strong { font-size: 9.8pt; color: #161616; }
-  .date { font-size: 8.3pt; color: #666; white-space: nowrap; }
-  ul { margin: 2px 0 0; padding-left: 15px; }
-  li { margin: 0 0 1.5px; }
-  .tags { margin-top: 3.5px; font-size: 8.2pt; line-height: 14px; color: #2e6e62; }
-  .edu { padding-top: 3px; margin-bottom: 13px; }
-  .edu .row { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 5px; }
-  .muted { margin-top: 3px; color: #333; }
-  a { color: inherit; text-decoration: none; }
-</style>
+<link rel="stylesheet" href="cv.css">
 </head>
 <body>
 
