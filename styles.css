@@ -748,6 +748,76 @@ section + section { border-top: 1px solid var(--border); }
 @media (max-width: 480px) { .check-table th, .check-table td { padding: 8px 10px; } }
 .case-figure { margin: 20px 0 0; }
 .case-figure img { display: block; max-width: 100%; height: auto; border-radius: var(--radius-sm); border: 1px solid var(--border); box-shadow: var(--shadow); }
+
+/* ---------- Enlarge pictures (script.js, initZoom) ----------
+   Each picture sits in a .zoom-wrap with a magnifier button in its corner; the enlarged
+   picture opens in a <dialog> over a dark backdrop, the same in both themes. */
+.zoom-wrap { position: relative; display: block; }
+.case-figure .zoom-wrap { display: inline-block; max-width: 100%; vertical-align: top; }
+.zoom-wrap img { cursor: zoom-in; }
+.zoom-btn {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow);
+  cursor: zoom-in;
+  transition: border-color 0.2s, color 0.2s;
+}
+.zoom-btn:hover, .zoom-btn:focus-visible { border-color: var(--accent); color: var(--accent-text); }
+.zoom-btn svg { width: 20px; height: 20px; }
+
+.zoom-dialog {
+  width: 100vw;
+  height: 100vh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 64px 16px 24px;
+  border: 0;
+  background: transparent;
+  box-sizing: border-box;
+}
+.zoom-dialog[open] { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; }
+.zoom-dialog::backdrop { background: rgba(10, 10, 12, 0.88); }
+.zoom-img {
+  /* script.js sets the width (fit to the window, at most 2x the file); these are only a safety net */
+  max-width: min(96vw, 1800px);
+  max-height: calc(100vh - 124px);
+  height: auto;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+}
+.zoom-caption { margin: 0; max-width: 64ch; text-align: center; font-size: 0.93rem; color: #e8e8ea; }
+.zoom-full { font-size: 0.85rem; color: #e8e8ea; text-decoration: underline; text-underline-offset: 3px; }
+.zoom-close {
+  position: fixed;
+  top: 14px;
+  right: 14px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(20, 20, 22, 0.75);
+  color: #fff;
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.zoom-close:hover, .zoom-close:focus-visible, .zoom-full:focus-visible { outline: 2px solid #c6ff4d; outline-offset: 2px; }
+html.zoom-open { overflow: hidden; }
+@media (prefers-reduced-motion: no-preference) {
+  .zoom-dialog[open] .zoom-img { animation: zoom-in 0.2s var(--ease); }
+}
+@keyframes zoom-in { from { opacity: 0; transform: scale(0.97); } to { opacity: 1; transform: none; } }
 .case-figure figcaption, .case-caption { font-size: 0.85rem; color: var(--text-muted); margin-top: 8px; }
 .case-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
 .case-pair .case-figure { margin-top: 20px; }
