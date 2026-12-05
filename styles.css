@@ -337,6 +337,7 @@ main > .wrap, .tab-panel { padding-top: 0; }
 
 .about-bio p { color: var(--text); }
 .about-bio p.muted { color: var(--text-muted); }
+.about-bio .about-card { margin-top: 28px; }   /* the Skills card, under the intro text */
 
 .about-card {
   background: var(--surface);
@@ -478,6 +479,7 @@ main > .wrap, .tab-panel { padding-top: 0; }
 #panel-about .identity-row,
 #panel-about .hero-lede,
 #panel-about .about-bio > p,
+#panel-about .about-bio > .about-card,
 #panel-about .about-sidebar .about-card {
   animation: about-fade-up 0.5s var(--ease) both;
 }
@@ -486,11 +488,11 @@ main > .wrap, .tab-panel { padding-top: 0; }
 #panel-about .about-bio > p:nth-child(1) { animation-delay: 0.14s; }
 #panel-about .about-bio > p:nth-child(2) { animation-delay: 0.19s; }
 #panel-about .about-bio > p:nth-child(3) { animation-delay: 0.24s; }
+#panel-about .about-bio > .about-card { animation-delay: 0.30s; }
 #panel-about .about-sidebar .about-card:nth-child(1) { animation-delay: 0.16s; }
 #panel-about .about-sidebar .about-card:nth-child(2) { animation-delay: 0.22s; }
 #panel-about .about-sidebar .about-card:nth-child(3) { animation-delay: 0.28s; }
 #panel-about .about-sidebar .about-card:nth-child(4) { animation-delay: 0.34s; }
-#panel-about .about-sidebar .about-card:nth-child(5) { animation-delay: 0.40s; }
 
 /* ---------- Project list (stacked rows) ---------- */
 
