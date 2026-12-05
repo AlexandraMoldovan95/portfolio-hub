@@ -4,18 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Desktop Buddy - Alexandra Moldovan</title>
-<meta name="description" content="A Windows app that records only the app being tested and cuts the run into MP4 clips, tested with 72 written test cases and a log of 27 bugs.">
+<meta name="description" content="A Windows app that records only the app being tested and cuts the run into short clips, tested like a QA project with written test cases and a bug log.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Alexandra Moldovan - Portfolio">
 <meta property="og:url" content="https://alexandra-moldovan.netlify.app/projects/desktop-buddy.html">
 <meta property="og:title" content="Desktop Buddy - Alexandra Moldovan">
-<meta property="og:description" content="A Windows app that records only the app being tested and cuts the run into MP4 clips, tested with 72 written test cases and a log of 27 bugs.">
+<meta property="og:description" content="A Windows app that records only the app being tested and cuts the run into short clips, tested like a QA project with written test cases and a bug log.">
 <meta property="og:image" content="https://desktop-buddy-demo.netlify.app/media/og-cover.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Desktop Buddy - Alexandra Moldovan">
-<meta name="twitter:description" content="A Windows app that records only the app being tested and cuts the run into MP4 clips, tested with 72 written test cases and a log of 27 bugs.">
+<meta name="twitter:description" content="A Windows app that records only the app being tested and cuts the run into short clips, tested like a QA project with written test cases and a bug log.">
 <meta name="twitter:image" content="https://desktop-buddy-demo.netlify.app/media/og-cover.jpg">
 <link rel="canonical" href="https://alexandra-moldovan.netlify.app/projects/desktop-buddy.html">
 
@@ -43,11 +43,10 @@
       <a href="../index.html#portfolio" class="back-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Back to portfolio</a>
       <div class="eyebrow">Windows app · Electron · QA</div>
       <h1>Desktop Buddy</h1>
-      <p class="detail-pitch">A Windows app that records only the app you are testing, starts and stops by itself, and turns the run into short MP4 clips. I built it to film AI-agent test runs of my own apps, and I tested it like a QA project: 72 written test cases, all passed, and a log of 27 bugs with steps to reproduce. Try the playable demo in your browser.</p>
+      <p class="detail-pitch">A Windows app that records only the app you are testing, starts and stops by itself, and turns the run into short MP4 clips. I built it to film AI agents testing my own apps, and I tested it like a QA project, with written test cases and a bug log. Try the playable demo in your browser.</p>
       <div class="detail-actions">
         <a href="https://desktop-buddy-demo.netlify.app/" class="btn btn-accent" target="_blank" rel="noopener">Live demo</a>
         <a href="https://github.com/AlexandraMoldovan95/desktop-buddy" class="btn btn-ghost" target="_blank" rel="noopener">View on GitHub</a>
-        <a href="#testing" class="btn btn-ghost">How I tested it</a>
       </div>
 
       <div class="detail-media">
@@ -57,20 +56,38 @@
       <div class="facts-grid">
         <div class="fact-block">
           <h2>What it does</h2>
-          <p>An animated buddy that grows with your focus time. It records one app window by its title, joins relaunches into one file, lets you mark good moments with one click, and cuts clips or a short movie from them. Also a focus timer with statistics, notes with reminders, a clipboard history that never saves secrets, and screenshots you can draw on. Works offline.</p>
+          <p>Records one app window, joins its restarts into one file, and lets you mark good moments and cut them into clips. It also has a focus timer, notes with reminders, a clipboard history that skips passwords, and screenshots you can draw on.</p>
         </div>
         <div class="fact-block">
           <h2>My role</h2>
-          <p>Product idea, UX and visual design, feature specs, the test plan and the bug log, and three audit rounds. The code was written in pair-programming with an AI assistant (Claude).</p>
+          <p>I decided what it does and how it looks, wrote the test plan, kept the bug log and ran the reviews. Claude Cowork, in the Claude desktop app, wrote the code; later changes were made with Claude Code.</p>
         </div>
         <div class="fact-block">
-          <h2>Proof</h2>
-          <p>72 of 72 written test cases passed · 27 bugs logged · 295 unit tests, run on Windows on every push.</p>
+          <h2>Result</h2>
+          <p>72 written test cases, all passed, and every bug logged with steps to reproduce it.</p>
         </div>
         <div class="fact-block">
           <h2>Status</h2>
-          <p>Live · v1.16.2 · MIT · source on GitHub.</p>
+          <p>A playable demo in the browser; the Windows app is free and open source.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-study" id="case-study">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>A buddy that films your tests</h2>
+        <p>
+          When an AI agent tests one of my apps, I want a video of what it did. A normal screen
+          recorder films the whole screen and keeps going when nothing happens. Desktop Buddy waits
+          for the app's window, records only that window, and can pause while nothing moves. You
+          mark the good moments with one click and cut them into clips or a short movie.
+        </p>
+        <p>
+          It is also a small companion: a round face that sits on your desktop and grows as you
+          work, with a focus timer, notes and reminders close at hand.
+        </p>
       </div>
     </div>
   </section>
@@ -78,56 +95,31 @@
   <section class="case-study" id="testing">
     <div class="wrap">
       <div class="section-head">
-        <h2>How I tested it</h2>
+        <h2>Tested like a QA project</h2>
         <p>
-          A desktop app that records other windows, saves your notes and touches files can lose data
-          in ways a quick click-through never shows. So I wrote the test cases down, ran them, and
-          logged every bug with steps to reproduce it.
+          An app that records other windows and saves your notes can lose data in ways a quick
+          click-through never shows. So I wrote the test cases down, ran them, and logged every bug
+          with steps to reproduce it. The test cases are in
+          <a href="https://github.com/AlexandraMoldovan95/desktop-buddy/blob/main/docs/qa/Desktop-Buddy-Test-Cases.xlsx" target="_blank" rel="noopener">a QA workbook</a>,
+          some run by hand on Windows and some automated, and all of them passed.
         </p>
       </div>
 
       <div class="case-step">
-        <h3>Three layers of checks</h3>
-        <p>
-          The 72 test cases are in
-          <a href="https://github.com/AlexandraMoldovan95/desktop-buddy/blob/main/docs/qa/Desktop-Buddy-Test-Cases.xlsx" target="_blank" rel="noopener">a workbook</a>
-          in standard QA format: preconditions, steps, expected and actual result, priority, type.
-          They were written and run on 4 and 5 October 2026.
-        </p>
-        <div class="table-wrap">
-          <table class="check-table">
-            <thead>
-              <tr><th scope="col">Layer</th><th scope="col">How it ran</th><th scope="col">Tests</th><th scope="col">Result</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>Written test cases</td><td>By hand, on Windows</td><td>48</td><td>all passed</td></tr>
-              <tr><td>Written test cases</td><td>Automated (14 full-app runs, 10 script runs)</td><td>24</td><td>all passed</td></tr>
-              <tr><td>Unit tests</td><td>On every push, on a Windows machine at GitHub</td><td>295</td><td>all passed there</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      <div class="case-step">
-        <h3>Bugs I logged, and how each was found</h3>
-        <p>
-          The log has 27 bugs. 20 came from audit rounds, where AI reviewers examined the app for
-          data loss, security, speed on a weak PC and beginner confusion, and I turned each finding
-          into a reproducible bug. The other 7 came from my own use on Windows. Most fixes came with a
-          test. Three examples:
-        </p>
+        <h3>Three bugs, and how they were found</h3>
         <ul class="case-list">
-          <li><strong>Data loss (BUG-002).</strong> Found by an audit. When antivirus or OneDrive locked the notes file, the app treated it as empty and overwrote it when you quit: 1 note before, 0 after. The app now never overwrites a file it couldn't read.</li>
-          <li><strong>The heart eyes disappeared (BUG-020).</strong> Found by me after a release. Choosing "Hearts" for the eyes showed only white dots. A new petting heart used the same style name as the eyes and hid them. I renamed it and added a test that fails if the page ever restyles anything the face is drawn with.</li>
-          <li><strong>A shortcut that didn't work (BUG-021).</strong> Found by me while taking screenshots: Ctrl+Shift+F9 marked nothing on my laptop, and a shortcut that works everywhere can steal keys from the app being tested. My decision was to remove it. A small flag next to the buddy now marks the moment with one click.</li>
+          <li>A review found that when antivirus or OneDrive locked the notes file, the app treated it as empty and overwrote it when you quit. Now it never overwrites a file it couldn't read.</li>
+          <li>I noticed after a release that choosing heart eyes showed only white dots: a new petting heart used the same style name and hid them. It was renamed, and a test now fails if anything restyles the face.</li>
+          <li>While taking screenshots, I found that the shortcut for marking a moment did nothing on my laptop. A shortcut that works everywhere can also steal keys from the app being tested, so I decided to remove it. A small flag next to the buddy marks the moment instead.</li>
         </ul>
       </div>
 
       <div class="case-step">
-        <h3>Three audit rounds</h3>
+        <h3>Reviews by AI agents</h3>
         <p>
-          Round 1 found about 100 issues and round 2 about 40. Round 3, a confirmation round, found 7
-          low-severity issues and nothing critical, high or medium. The cheap ones were fixed in 1.16.1.
+          AI reviewers also checked the app in three rounds, looking for data loss, security
+          problems, slow spots on a weak PC and screens that would confuse a beginner. I turned each
+          finding into a bug I could reproduce. The last round found only small issues.
         </p>
       </div>
     </div>
@@ -138,34 +130,31 @@
       <div class="section-head">
         <h2>How it's built</h2>
         <p>
-          Electron (a toolkit for building desktop apps from web technology) with plain JavaScript:
-          no UI framework, no build step.
+          Electron, a toolkit for building desktop apps from web technology, with plain JavaScript.
+          The only network use is sending an email you ask for, and saved passwords are encrypted
+          with your Windows account. Clips are cut with the browser's own video tools, so the
+          installer stays small. The live demo runs the app's own screens in the browser.
+        </p>
+        <p>
+          The full notes are on <a href="https://github.com/AlexandraMoldovan95/desktop-buddy#readme" target="_blank" rel="noopener">GitHub</a>: the test plan, the bug log, the review rounds and the unit tests.
         </p>
       </div>
-      <ul class="highlight-list">
-        <li><strong>Easy to test.</strong> The decision-making logic lives in small modules that don't need the app window, so the 295 unit tests run in seconds.</li>
-        <li><strong>No video program bundled.</strong> Clips are cut by replaying the video and recording it again with the browser's own tools. It takes as long as the clip, but the installer stays small.</li>
-        <li><strong>Private by default.</strong> The only network use is sending an email you ask for. A test fails if any other part of the code touches the network, and saved passwords are encrypted with your Windows account.</li>
-        <li><strong>A demo from the same code.</strong> The live demo runs the app's real pages in the browser, with a stand-in for the parts only a desktop app has. A test fails if the demo falls out of step with the app.</li>
-      </ul>
       <div class="stack-row">
         <span class="chip">Electron</span>
-        <span class="chip">Vanilla JavaScript</span>
+        <span class="chip">JavaScript</span>
         <span class="chip">MediaRecorder API</span>
-        <span class="chip">ESLint</span>
-        <span class="chip">GitHub Actions (Windows CI)</span>
+        <span class="chip">GitHub Actions</span>
       </div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
-      <div class="section-head"><h2>What I haven't done yet</h2></div>
+      <div class="section-head"><h2>What I'd do next</h2></div>
       <ul class="case-list">
-        <li>The audits were done by AI reviewers and me, not by independent testers.</li>
-        <li>The manual test cases were last run on 4 and 5 October 2026, before 1.16.2. That release updated two libraries for security alerts and gave the picture window a light theme.</li>
-        <li>It is Windows only in practice. The macOS code has never been tested, and the installer isn't code-signed, so Windows SmartScreen warns once.</li>
-        <li>No sound in recordings, because Windows doesn't expose sound per window.</li>
+        <li>Have it tested by someone other than me and the AI reviewers.</li>
+        <li>Run the manual test cases again on the newest version.</li>
+        <li>Test it on macOS, and sign the installer so Windows stops showing a warning the first time.</li>
       </ul>
     </div>
   </section>

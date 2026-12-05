@@ -4,18 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Skyline Weather - Alexandra Moldovan</title>
-<meta name="description" content="A weather app with a glass-and-sky design, where I measured text contrast on the real pixels and fixed it at the cause. Each visitor uses their own free key, so there is no shared key.">
+<meta name="description" content="A weather app with frosted-glass cards over a moving sky, designed so every text stays readable by day and by night.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Alexandra Moldovan - Portfolio">
 <meta property="og:url" content="https://alexandra-moldovan.netlify.app/projects/skyline-weather.html">
 <meta property="og:title" content="Skyline Weather - Alexandra Moldovan">
-<meta property="og:description" content="A weather app with a glass-and-sky design, where I measured text contrast on the real pixels and fixed it at the cause. Each visitor uses their own free key, so there is no shared key.">
+<meta property="og:description" content="A weather app with frosted-glass cards over a moving sky, designed so every text stays readable by day and by night.">
 <meta property="og:image" content="https://skyline-weatherapp-c67411.netlify.app/og-preview.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Skyline Weather - Alexandra Moldovan">
-<meta name="twitter:description" content="A weather app with a glass-and-sky design, where I measured text contrast on the real pixels and fixed it at the cause. Each visitor uses their own free key, so there is no shared key.">
+<meta name="twitter:description" content="A weather app with frosted-glass cards over a moving sky, designed so every text stays readable by day and by night.">
 <meta name="twitter:image" content="https://skyline-weatherapp-c67411.netlify.app/og-preview.png">
 <link rel="canonical" href="https://alexandra-moldovan.netlify.app/projects/skyline-weather.html">
 
@@ -43,11 +43,10 @@
       <a href="../index.html#portfolio" class="back-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Back to portfolio</a>
       <div class="eyebrow">Weather app · Design · Day and night</div>
       <h1>Skyline Weather</h1>
-      <p class="detail-pitch">Type in a city and see its current weather over an animated sky, by day or by night. The design is the point: the cards are frosted glass, so what shows through changes how readable the text is, and I measured that on the real screen and fixed every text that was too faint. Try it without a key: "Try the demo" shows sample data, clearly labelled.</p>
+      <p class="detail-pitch">Type a city and see its weather over an animated sky, by day or by night. The cards are frosted glass, so the sky behind them changes how easy the text is to read. Keeping every text readable was the main design job. You don't need a key to try it: the demo shows sample data.</p>
       <div class="detail-actions">
         <a href="https://skyline-weatherapp-c67411.netlify.app/" class="btn btn-accent" target="_blank" rel="noopener">Live demo</a>
         <a href="https://github.com/AlexandraMoldovan95/skyline-weather" class="btn btn-ghost" target="_blank" rel="noopener">View on GitHub</a>
-        <a href="#case-study" class="btn btn-ghost">Design case study</a>
       </div>
 
       <div class="detail-media">
@@ -58,19 +57,19 @@
       <div class="facts-grid">
         <div class="fact-block">
           <h2>What it does</h2>
-          <p>Shows the current weather for a city: temperature, feels-like, humidity, wind and pressure. A day and a night theme, and a demo mode that needs no key.</p>
+          <p>Shows the current weather for any city: temperature, feels-like, humidity, wind and pressure. It has a day and a night theme, and a demo that works without a key.</p>
         </div>
         <div class="fact-block">
           <h2>My role</h2>
-          <p>Product idea, UX, the design and the contrast checks. The code was written with an AI assistant (Claude).</p>
+          <p>I decided what it does, how it looks, and that every text has to be readable. Claude Cowork, in the Claude desktop app, wrote the code; later, Claude Code measured the contrast. I checked the results.</p>
         </div>
         <div class="fact-block">
-          <h2>Proof</h2>
-          <p>Text contrast measured on real pixels, lowest 5.64:1 at night · <a href="https://github.com/AlexandraMoldovan95/skyline-weather/blob/main/tests/logic.test.js" target="_blank" rel="noopener">19 unit tests</a> on every push.</p>
+          <h2>Result</h2>
+          <p>Every text passes WCAG AA, the usual standard for readable contrast, by day and by night.</p>
         </div>
         <div class="fact-block">
           <h2>Status</h2>
-          <p>Live · MIT · source on GitHub.</p>
+          <p>Live, free and open source.</p>
         </div>
       </div>
     </div>
@@ -79,47 +78,40 @@
   <section class="case-study" id="case-study">
     <div class="wrap">
       <div class="section-head">
-        <h2>Design case study: a sky you can read</h2>
+        <h2>A sky you can read</h2>
         <p>
-          The look is a sky: frosted-glass cards over an animated CSS sky with a sun and drifting
-          clouds, and a sunset orange used sparingly for the one main action. The catch with glass is
-          that the CSS alone doesn't tell you the contrast: what shows through the card changes it.
+          The look is a sky: frosted-glass cards over a moving sky with a sun and drifting clouds.
+          Sunset orange is kept for the one main button. Glass makes readability hard to judge,
+          because the sky behind a card changes the contrast. So the contrast had to be measured
+          on screenshots of the screen itself.
         </p>
       </div>
 
       <div class="case-step">
-        <h3>Design iteration (November 2026)</h3>
+        <h3>The first screen</h3>
         <p>
-          Two problems: the first screen asks for the visitor's own weather key before they've seen
-          anything, so someone without a key met a form first, and several texts were too faint on
-          the glass. I measured contrast on the real pixels of the screen, not from the CSS values,
-          then fixed it at the cause:
+          The first version asked for your own weather key before you could see anything, and
+          several texts were too faint on the glass. Two changes:
         </p>
         <ul class="case-list">
-          <li>The demo comes first, as the orange main button, with "or use your own key" and the key form below it.</li>
-          <li>Secondary and tertiary text got darker: from 2-3.5:1 to about 4.8:1 or more.</li>
-          <li>The orange buttons got dark text instead of white, which measured about 2.3:1.</li>
-          <li>The "Sample data" tag became an orange pill with dark text; orange text on the glass was about 1.2:1.</li>
-          <li>Error text became a darker red: from about 3.4:1 to 5.1-6.3:1.</li>
+          <li>The demo is now the first button, in orange. The form for your own key sits below it.</li>
+          <li>Faint grey text, white text on the orange buttons and the orange "Sample data" tag were hard to read. They now use darker colours, or dark text on orange.</li>
         </ul>
         <figure class="case-figure">
-          <img class="shot-light" src="../images/skyline-case/login-after.webp" width="496" height="677" loading="lazy"
+          <img class="shot-light" src="../images/skyline-case/login-after.webp" width="496" height="655" loading="lazy"
                alt="The first screen by day: an orange Try the demo button with dark text first, then the key form with a quieter Continue button">
-          <img class="shot-dark" src="../images/skyline-case/login-after-dark.webp" width="496" height="677" loading="lazy"
+          <img class="shot-dark" src="../images/skyline-case/login-after-dark.webp" width="496" height="655" loading="lazy"
                alt="The first screen at night: an orange Try the demo button with dark text first, then the key form with a quieter Continue button">
-          <figcaption>The first screen now: the demo first, dark text on orange, darker secondary text.</figcaption>
+          <figcaption>The first screen now: the demo first, dark text on orange.</figcaption>
         </figure>
       </div>
 
       <div class="case-step">
-        <h3>A night theme, checked the same way</h3>
+        <h3>A night theme</h3>
         <p>
-          A button on both screens switches to a night sky: deep navy to dusk purple, the sun turned
-          into a pale moon glow, dark glass and light text. The orange buttons keep their dark text.
-          On a first visit the system's dark or light setting decides, and the choice is saved in
-          that browser. I measured the text on the real pixels again, with the error message and the
-          demo card showing, on desktop and phone: every text passes WCAG AA contrast, and the
-          lowest at night is 5.64:1.
+          A button switches to a night sky: navy to purple, a pale moon instead of the sun, and dark
+          glass. On a first visit it follows your computer's setting, and it remembers your choice.
+          The text was measured again on desktop and phone, and it all passes in both themes.
         </p>
       </div>
     </div>
@@ -128,15 +120,14 @@
   <section>
     <div class="wrap">
       <div class="section-head">
-        <h2>What I checked, and what it found</h2>
+        <h2>What testing found</h2>
         <p>
-          Besides the contrast measurements, the logic has automated tests and I checked the screens in a browser.
+          The logic has automated tests that run on every change. The screens were checked by hand in a browser.
         </p>
       </div>
       <ul class="case-list">
-        <li><strong>A "broken" weather icon that wasn't.</strong> A plain orange circle looked like a broken image. The real network request, in the browser's developer tools, showed it was the weather service's own minimalist "clear sky" icon. Lesson: check the real request before assuming a bug.</li>
-        <li><strong>A city name typed as code.</strong> The city name was shown on the page as typed, so markup in it could have run. It is now escaped and shown as text, and a test covers it. Whatever is typed as the city also can't add extra settings to the request.</li>
-        <li><strong>Tests that can fail.</strong> When the logic moved into its own file, I broke it on purpose in 8 ways, and each time at least one test failed. A test that never fails proves nothing.</li>
+        <li>An orange circle looked like a broken weather icon. The network request showed it was the weather service's own "clear sky" icon, so there was nothing to fix.</li>
+        <li>A city name could carry hidden code that would run on the page. It is now shown as plain text, and a test checks it.</li>
       </ul>
     </div>
   </section>
@@ -146,20 +137,19 @@
       <div class="section-head">
         <h2>How it's built</h2>
         <p>
-          Plain HTML, CSS and JavaScript files, with no framework, no build step and nothing to
-          install. It calls the OpenWeatherMap weather service directly from the visitor's browser.
+          Plain HTML, CSS and JavaScript, with nothing to install. The app asks OpenWeatherMap for
+          the weather straight from your browser. Each visitor uses their own free key, so there is
+          no shared key that could leak, and no server in between. The key is saved in your
+          browser. That's fine for a personal project; a real product would keep it on a small server.
+        </p>
+        <p>
+          The full notes are on <a href="https://github.com/AlexandraMoldovan95/skyline-weather#readme" target="_blank" rel="noopener">GitHub</a>: the contrast measurements, the tests and the security settings.
         </p>
       </div>
-      <ul class="highlight-list">
-        <li><strong>Each visitor brings their own key.</strong> The app doesn't hold one shared key that could leak or hit usage limits. Each person pastes in their own free OpenWeatherMap key; there's no account and no server in between. Developers call this pattern BYOK (bring your own key).</li>
-        <li><strong>The trade-off is stated, not hidden.</strong> The key is remembered in the browser (localStorage) so nobody has to re-enter it, which means anyone with access to that device's developer tools could read it. That is accepted for a personal project. A real product would route requests through a small server instead.</li>
-        <li><strong>Rules from the server against injected code.</strong> The page's styles and scripts live in their own files, so a Content-Security-Policy (a list of what the page may run and load) can block any code injected into it.</li>
-        <li><strong>Logic kept apart from the page.</strong> The parts with no page behind them (wind direction, error messages, demo data, the theme choice) are in their own file, with unit tests that run on every push.</li>
-      </ul>
       <div class="stack-row">
-        <span class="chip">HTML5 / CSS3</span>
-        <span class="chip">Vanilla JavaScript</span>
-        <span class="chip">OpenWeatherMap API (BYOK)</span>
+        <span class="chip">HTML &amp; CSS</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">OpenWeatherMap API</span>
         <span class="chip">Netlify</span>
       </div>
     </div>
@@ -167,12 +157,10 @@
 
   <section>
     <div class="wrap">
-      <div class="section-head"><h2>What I haven't done yet</h2></div>
+      <div class="section-head"><h2>What I'd do next</h2></div>
       <ul class="case-list">
-        <li>No usability testing with other people.</li>
-        <li>The sky is animated, so contrast was measured on screenshots, not on every moment of the animation.</li>
-        <li>The tests cover the logic only. The screens (login, search, the card) were checked by hand in a browser, with no automated test.</li>
-        <li>The key is stored in plain text in the browser. Next step for a real product: a small server that holds it.</li>
+        <li>Test it with people who haven't seen it before.</li>
+        <li>Check the contrast while the sky is moving. So far it was measured on still screenshots.</li>
       </ul>
     </div>
   </section>

@@ -4,18 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Claritate - Alexandra Moldovan</title>
-<meta name="description" content="Upload a messy sales spreadsheet and get dashboards, a pivot table and a PDF report, with every cleaning step shown. Designed to keep the numbers calm and readable, in light and dark.">
+<meta name="description" content="Upload a messy sales spreadsheet and get calm, readable dashboards, a pivot table and a PDF report, with every cleaning step explained.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Alexandra Moldovan - Portfolio">
 <meta property="og:url" content="https://alexandra-moldovan.netlify.app/projects/claritate.html">
 <meta property="og:title" content="Claritate - Alexandra Moldovan">
-<meta property="og:description" content="Upload a messy sales spreadsheet and get dashboards, a pivot table and a PDF report, with every cleaning step shown. Designed to keep the numbers calm and readable, in light and dark.">
+<meta property="og:description" content="Upload a messy sales spreadsheet and get calm, readable dashboards, a pivot table and a PDF report, with every cleaning step explained.">
 <meta property="og:image" content="https://claritate.vercel.app/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Claritate - Alexandra Moldovan">
-<meta name="twitter:description" content="Upload a messy sales spreadsheet and get dashboards, a pivot table and a PDF report, with every cleaning step shown. Designed to keep the numbers calm and readable, in light and dark.">
+<meta name="twitter:description" content="Upload a messy sales spreadsheet and get calm, readable dashboards, a pivot table and a PDF report, with every cleaning step explained.">
 <meta name="twitter:image" content="https://claritate.vercel.app/og.jpg">
 <link rel="canonical" href="https://alexandra-moldovan.netlify.app/projects/claritate.html">
 
@@ -43,11 +43,10 @@
       <a href="../index.html#portfolio" class="back-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Back to portfolio</a>
       <div class="eyebrow">Data app · UI design</div>
       <h1>Claritate</h1>
-      <p class="detail-pitch">Upload a sales spreadsheet (CSV or Excel) and get dashboards, a pivot table and a PDF report, without building any of it yourself. Real exports are messy, so the app shows what it found and fixed instead of hiding it. You can also ask questions about the data; the answers are calculated by code, not by an AI. The app is in Romanian on purpose (it was built for a Romanian course brief). To try it, use an example file on the start screen.</p>
+      <p class="detail-pitch">Upload a sales spreadsheet (CSV or Excel) and get dashboards, a pivot table and a PDF report, without building any of it yourself. Sales files are often messy, so the app shows what it cleaned. You can also ask it questions; fixed rules answer them, with no AI, so the figures are never made up. The app is in Romanian on purpose: it was built for a Romanian course brief. To try it, pick an example file on the start screen.</p>
       <div class="detail-actions">
         <a href="https://claritate.vercel.app" class="btn btn-accent" target="_blank" rel="noopener">Live demo</a>
         <a href="https://github.com/AlexandraMoldovan95/claritate" class="btn btn-ghost" target="_blank" rel="noopener">View on GitHub</a>
-        <a href="#case-study" class="btn btn-ghost">Design case study</a>
       </div>
 
       <div class="detail-media">
@@ -58,19 +57,19 @@
       <div class="facts-grid">
         <div class="fact-block">
           <h2>What it does</h2>
-          <p>Six dashboards (summary, delivered and lost revenue, best and worst month, top customers and products, order health), a pivot table, a PDF report, a comparison of two files, and questions in Romanian. A "What I cleaned" report gives the reason for every row changed.</p>
+          <p>Six ready-made dashboards, a pivot table, a PDF report and a comparison of two files. A short report explains every row it changed while cleaning.</p>
         </div>
         <div class="fact-block">
           <h2>My role</h2>
-          <p>Product idea, UX, the cleaning rules, and the decisions about what a figure means (for example, whether cancelled orders count). The code was written with an AI assistant (Claude).</p>
+          <p>I decided what the app does, how it cleans a file, and what each figure means, for example whether cancelled orders count as sales. Claude Cowork, in the Claude desktop app, wrote the code; later changes were made with Claude Code.</p>
         </div>
         <div class="fact-block">
-          <h2>Proof</h2>
-          <p>A messy 145-row file cleaned to 129 valid orders · 3 real bugs found by testing, below · <a href="https://github.com/AlexandraMoldovan95/claritate/actions/workflows/tests.yml" target="_blank" rel="noopener">10 automated tests</a> on every push.</p>
+          <h2>Result</h2>
+          <p>A messy test file of 145 rows came out as 129 valid orders, with every removed row explained.</p>
         </div>
         <div class="fact-block">
           <h2>Status</h2>
-          <p>Live on Vercel · MIT · source on GitHub. Uploaded files are kept for 90 days.</p>
+          <p>Live, free and open source.</p>
         </div>
       </div>
     </div>
@@ -79,35 +78,31 @@
   <section class="case-study" id="case-study">
     <div class="wrap">
       <div class="section-head">
-        <h2>Design case study: calm dashboards where the numbers lead</h2>
+        <h2>The numbers come first</h2>
         <p>
           Claritate is for someone with a sales export and no time to build a pivot table: open a
-          link, upload the file, see the dashboard, on a laptop or a phone. The screen has to stay
-          calm enough that the numbers and charts are always the most visible thing on it.
+          link, upload the file, see the dashboard, on a laptop or a phone. The screen stays calm,
+          so the numbers are always the first thing you see.
         </p>
       </div>
 
       <div class="case-step">
-        <h3>Adapt a business style for a data app</h3>
+        <h3>A calm business look</h3>
         <p>
-          I started from an existing "Corporate Trust" design system, written for a landing page,
-          and adapted it for a data app. I kept its indigo-and-violet palette. The decoration
-          (gradients, colored shadows) stays mostly in the header and the upload area; the
-          dashboards use calm white cards, large numbers that don't jump when values change, and
-          no animation.
-        </p>
-        <p>
-          I added a color for negative values, which the system didn't have. Color is never the
-          only signal: changes also get an arrow or a sign.
+          I started from a business design system made for a landing page and adapted it for data.
+          The colour and decoration stay in the header and the upload area. The dashboards use
+          plain white cards, large numbers and no animation. A change always gets an arrow or a
+          sign too, so colour is never the only clue.
         </p>
       </div>
 
       <div class="case-step">
-        <h3>A dark theme that switches everything together</h3>
+        <h3>Day and night</h3>
         <p>
-          Every hard-coded color moved into a variable, so dashboards, charts, pivot table,
-          comparison and report all switch together. It follows the device setting by default, and
-          printing or saving as PDF always uses the light theme.
+          Everything switches to the dark theme together: the dashboards, the charts, the pivot
+          table and the report. Printing always uses the light theme. An automated accessibility
+          review found buttons too small to tap, faint text and headings out of order; all were
+          fixed, and on phones the upload box moved up, right after the intro.
         </p>
         <div class="case-pair">
           <figure class="case-figure">
@@ -119,18 +114,7 @@
                  alt="The same summary dashboard in the dark theme, on dark navy cards">
           </figure>
         </div>
-        <p class="case-caption">The same dashboard in both themes (the app is in Romanian on purpose).</p>
-      </div>
-
-      <div class="case-step">
-        <h3>After the audit</h3>
-        <p>
-          An automated accessibility audit scored the first version 15 out of 20. I fixed tap
-          targets under 44 px, low text contrast, a long file name that wrapped badly on phones,
-          and the heading order. After a review in November 2026, the upload card moved up on
-          phones, right after the intro, and I raised the contrast of control borders, muted text
-          and the dark-theme headline to AA.
-        </p>
+        <p class="case-caption">The same dashboard in both themes.</p>
       </div>
     </div>
   </section>
@@ -138,30 +122,28 @@
   <section class="case-study">
     <div class="wrap">
       <div class="section-head">
-        <h2>Messy data: what it finds, and what it does</h2>
+        <h2>Messy files welcome</h2>
         <p>
-          Most sales exports aren't clean. My main test file had 145 lines under the header: 3
-          blank, 7 "TOTAL" rows that would have doubled the sums, and 6 exact duplicates. That
-          leaves 129 valid orders, and the app lists what it removed.
+          Most sales exports aren't clean. My main test file had blank rows, "TOTAL" rows that would
+          have doubled the sums, and duplicate orders. The app removes them and lists what it removed.
         </p>
       </div>
 
       <div class="case-step">
-        <h3>Three bugs that testing found</h3>
+        <h3>What it does when it can't be sure</h3>
         <ul class="case-list">
-          <li><strong>A total row it didn't remove.</strong> I tested with a real Excel file where the "TOTAL" label sat in the last column instead of the first. The first version only looked at the first cell, so that row stayed in and inflated the sums. It now checks every id and category column.</li>
-          <li><strong>Excel numbers read a thousand times too small.</strong> Converting a sheet to text the obvious way gives American formatting ("2,400" for 2400, "3/14/26" for a date), which the cleaning, written for Romanian formatting, misread: sums 1000 times too small, or days and months swapped. The app now reads the real cell values.</li>
-          <li><strong>A fix that broke an older one.</strong> When I re-ran the 10 automated tests on 15 November 2026, one failed: the total-row fix had replaced the "row starts with TOTAL" check instead of adding to it. Fixed and re-run.</li>
+          <li>The same customer written three ways ("Delta Foods SA", "DELTA FOODS SA", "delta foods sa ") becomes one customer.</li>
+          <li>If two rows share an order number but say different things, both stay and the app warns you, because it can't know which one is right.</li>
+          <li>Romanian and English number formats are both read correctly, and lei and euro are kept apart, with no made-up exchange rate.</li>
         </ul>
       </div>
 
       <div class="case-step">
-        <h3>What it does instead of guessing</h3>
+        <h3>What testing found</h3>
         <ul class="case-list">
-          <li><strong>The same order ID with different content:</strong> both rows are kept and a warning is shown, because there's no way to know which is right.</li>
-          <li><strong>Spelling variants:</strong> "Delta Foods SA", "DELTA FOODS SA" and "delta foods sa " become one customer.</li>
-          <li><strong>Mixed formats:</strong> "1.841,86" (Romanian) and 1,841.86 (English) are read as the same value. RON and EUR are calculated separately, with no invented exchange rate.</li>
-          <li><strong>A header that isn't on the first row:</strong> if the file starts with a few lines of text, the app finds the real column names.</li>
+          <li>A total row the app missed, because its "TOTAL" label was in the last column. It now checks every column.</li>
+          <li>Excel numbers read a thousand times too small, because of American number formatting. The app now reads the cell values directly.</li>
+          <li>A fix that broke an older one. When I re-ran the automated tests, one failed: the new total-row check had replaced the old one. Now both work.</li>
         </ul>
       </div>
     </div>
@@ -172,16 +154,16 @@
       <div class="section-head">
         <h2>How it's built</h2>
         <p>
-          A TypeScript app on Vercel. It started on Val Town and moved when Val Town shut down;
-          the calculation code didn't need to change. Uploads are stored in Upstash Redis (a hosted
-          key-value store).
+          A TypeScript app on Vercel. It started on Val Town and moved when Val Town shut down; the
+          calculations didn't need to change. Fixed rules turn a question into a plan, the code does
+          the maths, and the page shows the plan under every answer. An AI planner exists in the
+          code but is switched off. The app shows delivered and lost revenue, but never profit,
+          because the files have no cost data.
+        </p>
+        <p>
+          The full notes are on <a href="https://github.com/AlexandraMoldovan95/claritate#readme" target="_blank" rel="noopener">GitHub</a>: the cleaning rules, the tests and the move from Val Town.
         </p>
       </div>
-      <ul class="highlight-list">
-        <li><strong>Answers come from code, not AI, and the page says so.</strong> A set of fixed rules turns a question into a plan (what to calculate, on which column, grouped how). The code checks the plan, does the arithmetic and writes the answer. Under every answer, the app shows the plan and "plan chosen by: fixed rules, no AI". If a question names something that isn't in the file, it says so instead of returning the company-wide total.</li>
-        <li><strong>An AI planner is built but switched off.</strong> The first version used a free AI model to choose the plan, never the figures. On Vercel there is no free equivalent and I didn't add a paid key. A safety check in the code (<code>guardPlan</code>) corrects a model plan that contradicts the question, and the tests include a bad model plan that must be rejected.</li>
-        <li><strong>"Delivered revenue" and "lost revenue", never "profit".</strong> The files have no cost data, so the app won't invent a profit figure. Cancelled and returned amounts are listed under the same answer, never silently counted or dropped.</li>
-      </ul>
       <div class="stack-row">
         <span class="chip">TypeScript</span>
         <span class="chip">Vercel</span>
@@ -193,12 +175,11 @@
 
   <section>
     <div class="wrap">
-      <div class="section-head"><h2>What I haven't done yet</h2></div>
+      <div class="section-head"><h2>What I'd do next</h2></div>
       <ul class="case-list">
-        <li>No usability testing with people using their own sales files.</li>
-        <li>The accessibility audit ran once, on the first version. The pivot table, comparison and dark theme were checked by hand, not re-audited.</li>
-        <li>Anyone with a dashboard link can open it (there is no login), and the app says not to upload confidential data. Files are limited to 5 MB and 50,000 rows, and only one Excel sheet is read. Next step in the README: accounts, expiring links or browser-only analysis.</li>
-        <li>Questions only work in the phrasings I tested (about 80, checked by hand against separately calculated figures). Anything else gets a clear refusal. The optional AI planner is the obvious next step.</li>
+        <li>Test it with people using their own sales files.</li>
+        <li>Add accounts or links that expire. Today anyone with a dashboard link can open it, so the app asks you not to upload private data.</li>
+        <li>Switch the AI planner on, so the app understands more ways of asking. Today it answers only the phrasings I tested.</li>
       </ul>
     </div>
   </section>

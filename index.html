@@ -68,38 +68,27 @@
       <div class="about-grid">
         <div class="about-bio">
           <p>
-            I spent the last few years in technical support - most recently
+            I spent the last few years in technical support, most recently
             three years at <strong>HP</strong> as an EMEA Level&nbsp;1 Technical
             Support Engineer, troubleshooting issues for internal teams and
             partners, escalating to multiple engineering teams, and acting
             as the go-to specialist on my own team's tooling. Alongside that, I
-            worked as a QA tester at uTest, getting my first
-            real hands-on exposure to structured test cycles and bug reporting.
+            worked as a QA tester at uTest, my first hands-on experience with
+            structured test cycles and bug reporting.
           </p>
           <p>
             In June 2026 I left full-time work for a focused career break. I
-            completed the <strong>"Vibe Coding" course at Step IT Academy</strong>,
-            building real applications with AI-assisted development, and built
-            the nine projects in the Portfolio tab - product decisions, UX,
-            code written with an AI agent, and testing.
+            completed the <strong>"Vibe Coding" course at Step IT Academy</strong>
+            and built the nine projects in the Portfolio tab with
+            <strong>Claude</strong>, Anthropic's AI agent: I decide what gets
+            built, how it looks and how it's tested, and the agent writes the code.
             I'm also studying for <strong>ISTQB certification</strong> on my own.
           </p>
           <p>
-            I didn't choose this path only to close a skills gap. I think
-            AI-assisted development is where software is heading, and I'd
-            rather start now than catch up later. It helps that I genuinely
-            like the work: I kept building past what the course required, and
-            I stay open to learning whatever the next project demands.
-          </p>
-          <p>
-            I'm upfront about how these were built: the product decisions, UX,
-            specs, and testing are mine; the code was written in
-            pair-programming with an AI assistant (Claude). Several projects
-            share a pattern I keep coming back to - have the AI propose a
-            plan and let code validate or execute it, never the AI directly -
-            because I don't want what ships to depend on the model behaving
-            perfectly every time. I think that's an honest and increasingly
-            normal way to work, and I'd rather say so than pretend otherwise.
+            I think working with AI is where software is going, and I want to be
+            good at it early. I kept building past what the course required,
+            because I like the work. How I work with the AI is described below,
+            next to how I test and how I design.
           </p>
         </div>
 
@@ -161,24 +150,22 @@
         <div class="section-head">
           <h2>Background</h2>
           <p>
-            Years of translating confusing technical problems into clear fixes
-            - for internal teams at HP, players at Teleperformance, and
-            customers at Playtika - showed me how much difference it makes
-            when software is actually tested well before it reaches someone
-            having a bad day. uTest gave me a first real taste of structured
-            QA, and I wanted more of it: not just finding bugs, but
-            understanding how the software gets built in the first place.
+            For years I turned confusing technical problems into clear fixes: for
+            internal teams at HP, players at Teleperformance and customers at
+            Playtika. It showed me how much it matters when software is tested
+            well before it reaches someone who is already having a bad day. uTest
+            gave me my first taste of structured QA, and I wanted more: I wanted
+            to understand how software gets built, too.
             The <a href="#portfolio">Portfolio tab</a> shows what came out of it.
           </p>
           <p><strong>How I test.</strong> In three steps:</p>
           <ul class="bg-list">
             <li><strong>Explore like the user.</strong> I start from the person who will use the app:
-              what they would try, which buttons they would press, which combinations are worth
-              trying. I walk through the whole interface, in the light and the dark theme side by
-              side where an app has both, and I check that things look and feel right, not only that
-              they work, because a test can pass and still miss what the user expects.</li>
+              what they would try and which buttons they would press. I go through the whole
+              interface, in both themes where there are two, and check that things look and feel
+              right as well as work. A test can pass and still miss what the user expects.</li>
             <li><strong>Report what breaks.</strong> When something breaks, I narrow it down before I
-              report it and write exact steps, so the fix goes to the real cause.</li>
+              report it and write exact steps, so the fix goes to the cause.</li>
             <li><strong>Retest after the fix.</strong> I retest every place the same thing appears,
               then run a short smoke test; where I can, a bug I found by hand gets an automated check,
               so it can't quietly come back. And finding no more bugs doesn't mean there are none.</li>
@@ -191,23 +178,46 @@
               from my manual testing, and
               <a href="https://note-organizer-8f7772.netlify.app/testing" target="_blank" rel="noopener">how the plan is used</a>.</li>
             <li>Desktop Buddy:
-              <a href="https://github.com/AlexandraMoldovan95/desktop-buddy/blob/main/docs/qa/Desktop-Buddy-Test-Cases.xlsx" target="_blank" rel="noopener">72 test cases with a defect log</a>,
-              48 run by hand on Windows and 24 automated.</li>
+              <a href="https://github.com/AlexandraMoldovan95/desktop-buddy/blob/main/docs/qa/Desktop-Buddy-Test-Cases.xlsx" target="_blank" rel="noopener">72 test cases with a bug log</a>,
+              some run by hand on Windows and some automated.</li>
             <li>Job Tracker:
               <a href="projects/job-tracker.html#testing">data-privacy checks from a second account</a>,
               each with its expected and actual result.</li>
           </ul>
           <p>
-            <strong>How I design.</strong> Each app has its own look because each one has a
-            different job, and it has to be practical and easy to use, not just good-looking. I
-            start from an existing style direction that fits the people who will use it, then
-            adapt it to real content and remove what doesn't help. Each project's page has a short
-            design case study:
+            <strong>How I design.</strong> Each app has its own look, because each one has a
+            different job. It has to be easy to use first, and good-looking second. I start from
+            an existing style that fits the people who will use it, then adapt it to the real
+            content and remove what doesn't help. Each project's page tells how its app was designed,
+            for example
             <a href="projects/flashcards.html#case-study">Flashcards</a>,
             <a href="projects/job-tracker.html#case-study">Job Tracker</a>,
             <a href="projects/skyline-weather.html#case-study">Skyline Weather</a>,
             <a href="projects/halvorsen-reyes-builders.html#case-study">Halvorsen &amp; Reyes</a> and
             <a href="projects/claritate.html#case-study">Claritate</a>.
+          </p>
+          <p><strong>How I work with AI.</strong> I build with Claude, Anthropic's AI agent: Note
+            Organizer in Claude Code, the other apps in Claude Cowork, in the Claude desktop app,
+            with later changes in Claude Code. It writes the code, and I decide what gets built and
+            check that it works. Three habits:</p>
+          <ul class="bg-list">
+            <li><strong>Set the rules.</strong> I give the agent written rules: nothing is published,
+              deleted or pushed to GitHub without my yes, keys never go into the code, and it has to
+              tell me plainly when an idea of mine has a technical problem, instead of just agreeing.</li>
+            <li><strong>Test what it writes.</strong> Changes go through unit tests, my own test cases
+              and reviews by separate AI agents. In Flashcards, the tests found two bugs in the
+              AI-written code. In Job Tracker, a review I asked for found a gap in the database rules.
+              And I use the apps myself: I found Desktop Buddy's missing heart eyes after a release.</li>
+            <li><strong>Make the decisions.</strong> The agent suggests; I choose. In Flashcards, a
+              review flagged the indigo most AI tools start with, and I picked a warm paper look
+              instead. In Desktop Buddy, I removed a shortcut that could steal keys from the app being
+              tested. When Supabase warned it would pause a demo's database, I asked for a check that
+              keeps it awake.</li>
+          </ul>
+          <p>
+            When an app uses AI itself, the same idea applies: the AI suggests and ordinary code
+            checks, as in <a href="projects/video-editor.html#how-it-works">Video Editor</a>, so what
+            ships doesn't depend on the model behaving perfectly every time.
           </p>
         </div>
 
@@ -222,7 +232,7 @@
             <ul>
               <li>I stepped away from full-time technical support in June 2026 to pursue a focused, educational transition into QA and AI-assisted development.</li>
               <li>I completed the "Vibe Coding" course at Step&nbsp;IT Academy and shipped nine projects (details under Certifications, below).</li>
-              <li>I practice a complete product workflow on every project: scoping what to build, making UX decisions, writing and reviewing code with an AI coding agent, testing it, and shipping it to a live environment.</li>
+              <li>I practice a complete product workflow on every project: scoping what to build, making UX decisions, writing and reviewing code with Claude, an AI agent, testing it, and shipping it to a live environment.</li>
             </ul>
           </article>
 
@@ -261,9 +271,9 @@
             </div>
             <ul>
               <li>Handled customer complaints for a mobile gaming company, tracked through ServiceNow as the ticketing system, finding solutions or alternatives within strict SLA time limits.</li>
-              <li>Followed up until each case was actually resolved, not just closed.</li>
+              <li>Followed up on each case until the customer's problem was solved.</li>
               <li>Took on informal team-coordination duties - organizing the day's tasks and deciding who on the team handled which case.</li>
-              <li>Judged which complaints were beyond front-line scope and escalated them to the right specialized department instead of attempting a workaround.</li>
+              <li>Judged which complaints were beyond front-line scope and escalated them to the right specialized department.</li>
             </ul>
           </article>
 
@@ -351,7 +361,7 @@
       <div class="tab-hero">
         <div class="eyebrow">Portfolio</div>
         <h1>Nine things I built, start to finish.</h1>
-        <p class="hero-lede">Click any project for the full write-up: what it does, why it's built that way, and links to the code and live demo where one exists.</p>
+        <p class="hero-lede">Click any project to see what it does, how it was designed and how I tested it, with links to the live demo and the code.</p>
       </div>
 
       <div class="project-list">
@@ -381,7 +391,7 @@
               <span class="chip">Your own AI key</span>
             </div>
             <h2>Flashcards</h2>
-            <p>A study app that brings each card back just before you'd forget it (spaced repetition, the SM-2 method), and can write cards for you with AI if you add your own key. No account: your cards stay in your browser. Hosted on Netlify.</p>
+            <p>A study app that brings each card back just before you'd forget it (spaced repetition, a simplified SM-2 method), and can write cards for you with AI if you add your own key. No account: your cards stay in your browser. Hosted on Netlify.</p>
           </div>
           <div class="project-row-arrow"><span class="arrow-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
         </a>
@@ -396,7 +406,7 @@
               <span class="chip">Your own API key</span>
             </div>
             <h2>Skyline Weather</h2>
-            <p>Type in a city and get the live weather. Each visitor uses their own free weather key, so there's no shared key to leak or run out, and a demo with sample data needs no key at all. Hosted on Netlify.</p>
+            <p>Type in a city and see its weather over an animated sky, by day or by night. Each visitor uses their own free weather key, so there's no shared key to leak or run out, and a demo with sample data needs no key at all. Hosted on Netlify.</p>
           </div>
           <div class="project-row-arrow"><span class="arrow-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
         </a>
@@ -410,7 +420,7 @@
               <span class="chip">Netlify</span>
             </div>
             <h2>Halvorsen &amp; Reyes Builders</h2>
-            <p>A one-page website for a fictional construction company, with a working quote form and a chatbot that only answers questions about the company (the AI is on for live demos; a scripted helper answers in between). Spam limits and data protection run on the server, and the AI key never reaches the browser. Data in Supabase; hosted on Netlify.</p>
+            <p>A one-page website for a fictional construction company, with a working quote form and a chatbot that only answers questions about the company. Spam limits run on the server, and the AI key never reaches the browser. Data in Supabase; hosted on Netlify.</p>
           </div>
           <div class="project-row-arrow"><span class="arrow-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
         </a>
@@ -440,7 +450,7 @@
               <span class="chip">Stripe (test mode)</span>
             </div>
             <h2>Job Tracker</h2>
-            <p>Track job applications, companies and replies in one place. Each person sees only their own data, and the database itself enforces that, not just the screen. A test-mode Stripe button shows a checkout; no real payment. Data in Supabase; hosted on Netlify.</p>
+            <p>Track job applications, companies and replies in one place. Each person sees only their own data, and the database itself makes sure of it. A test-mode Stripe button shows a checkout; no real payment. Data in Supabase; hosted on Netlify.</p>
           </div>
           <div class="project-row-arrow"><span class="arrow-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
         </a>
@@ -455,7 +465,7 @@
               <span class="chip">UI in Romanian</span>
             </div>
             <h2>Claritate</h2>
-            <p>Upload a sales spreadsheet (CSV or Excel) and get six ready-made dashboards, a pivot table and a comparison of two files. It cleans the data by itself and answers questions in Romanian - all by code, no AI model involved.</p>
+            <p>Upload a sales spreadsheet (CSV or Excel) and get six ready-made dashboards, a pivot table and a comparison of two files. It cleans the data by itself and answers questions in Romanian with fixed rules, so the figures are never made up.</p>
           </div>
           <div class="project-row-arrow"><span class="arrow-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
         </a>
@@ -487,7 +497,7 @@
                 <rect x="0" y="84" width="90" height="34" rx="7" fill="var(--surface)" stroke="var(--accent)" stroke-width="2.5"/>
               </g>
               <text x="355" y="410" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="22" font-weight="600" fill="var(--text)">Chunks</text>
-              <text x="355" y="434" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" fill="var(--text-muted)">overlapping windows</text>
+              <text x="355" y="434" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" fill="var(--text-muted)">overlapping pieces</text>
               <path d="M 440 300 L 482 300" stroke="var(--text-muted)" stroke-width="2.5" marker-end="url(#arrowhead)"/>
               <g transform="translate(520,240)">
                 <circle cx="60" cy="60" r="58" fill="none" stroke="var(--border)" stroke-width="2"/>
@@ -502,7 +512,7 @@
                 <line x1="60" y1="60" x2="25" y2="90" stroke="var(--accent)" stroke-width="1.5" opacity="0.6"/>
               </g>
               <text x="580" y="410" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="22" font-weight="600" fill="var(--text)">Embed</text>
-              <text x="580" y="434" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" fill="var(--text-muted)">local model, 384-dim</text>
+              <text x="580" y="434" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" fill="var(--text-muted)">small local model</text>
               <path d="M 668 300 L 710 300" stroke="var(--text-muted)" stroke-width="2.5" marker-end="url(#arrowhead)"/>
               <g transform="translate(740,235)">
                 <path d="M0 18 a60 18 0 1 0 120 0 a60 18 0 1 0 -120 0" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
@@ -527,7 +537,7 @@
               <span class="chip">Your own AI key</span>
             </div>
             <h2>Document Embedding Studio</h2>
-            <p>Drop in your own documents (PDF, Word, notes), then search them or ask an AI questions that it answers from those files. Everything is prepared on your own computer.The full app runs locally in Docker; a walkthrough with sample data is on Netlify.</p>
+            <p>Drop in your own documents (PDF, Word, notes), then search them or ask an AI questions that it answers from those files. Everything is prepared on your own computer. The full app runs locally in Docker; a walkthrough with sample data is on Netlify.</p>
           </div>
           <div class="project-row-arrow"><span class="arrow-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
         </a>
@@ -542,7 +552,7 @@
               <span class="chip">Vercel (demo)</span>
             </div>
             <h2>Video Editor</h2>
-            <p>Turns your raw clips and photos into a short vertical video for social media. The AI proposes the edit; the code checks it and renders it with ffmpeg, so a bad AI answer is caught before anything is rendered. The full app runs on your computer (it needs ffmpeg and your own Anthropic key); a demo of the screens and edit plans is on Vercel.</p>
+            <p>Turns your raw clips and photos into a short vertical video for social media. The AI suggests the edit, and the code checks it before anything is made. The full app runs on your computer (it needs ffmpeg and your own Anthropic key); a demo of the screens and edit plans is on Vercel.</p>
           </div>
           <div class="project-row-arrow"><span class="arrow-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
         </a>

@@ -4,18 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Flashcards - Alexandra Moldovan</title>
-<meta name="description" content="A flashcards app that shows each card again just before you'd forget it. Three design passes, and 34 unit tests that found two bugs.">
+<meta name="description" content="A calm flashcard app that brings each card back just before you'd forget it, designed in three passes and checked with unit tests.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Alexandra Moldovan - Portfolio">
 <meta property="og:url" content="https://alexandra-moldovan.netlify.app/projects/flashcards.html">
 <meta property="og:title" content="Flashcards - Alexandra Moldovan">
-<meta property="og:description" content="A flashcards app that shows each card again just before you'd forget it. Three design passes, and 34 unit tests that found two bugs.">
+<meta property="og:description" content="A calm flashcard app that brings each card back just before you'd forget it, designed in three passes and checked with unit tests.">
 <meta property="og:image" content="https://flashcards-bedce5.netlify.app/og-cover.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Flashcards - Alexandra Moldovan">
-<meta name="twitter:description" content="A flashcards app that shows each card again just before you'd forget it. Three design passes, and 34 unit tests that found two bugs.">
+<meta name="twitter:description" content="A calm flashcard app that brings each card back just before you'd forget it, designed in three passes and checked with unit tests.">
 <meta name="twitter:image" content="https://flashcards-bedce5.netlify.app/og-cover.jpg">
 <link rel="canonical" href="https://alexandra-moldovan.netlify.app/projects/flashcards.html">
 
@@ -43,11 +43,10 @@
       <a href="../index.html#portfolio" class="back-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Back to portfolio</a>
       <div class="eyebrow">Web app · Design-led · Unit-tested</div>
       <h1>Flashcards</h1>
-      <p class="detail-pitch">A flashcard app for students that shows each card again just before you'd forget it. You grade yourself Hard, Ok or Easy, and the app decides when the card comes back. It went through three design passes, and 34 unit tests found two bugs in it. Everything stays in your browser: no account. To try it, open the live demo and load the sample deck.</p>
+      <p class="detail-pitch">A flashcard app for students that shows each card again just before you'd forget it. You grade yourself Hard, Ok or Easy, and the app decides when the card comes back. Everything stays in your browser, with no account. To try it, open the live demo and load the sample deck.</p>
       <div class="detail-actions">
         <a href="https://flashcards-bedce5.netlify.app/" class="btn btn-accent" target="_blank" rel="noopener">Live demo</a>
         <a href="https://github.com/AlexandraMoldovan95/flashcards" class="btn btn-ghost" target="_blank" rel="noopener">View on GitHub</a>
-        <a href="#case-study" class="btn btn-ghost">Design case study</a>
       </div>
 
       <div class="detail-media">
@@ -58,19 +57,19 @@
       <div class="facts-grid">
         <div class="fact-block">
           <h2>What it does</h2>
-          <p>Cards with categories and search, two quiz modes, hints you buy with coins you earn, and stats. It can also draft cards from text you paste, using your own AI key.</p>
+          <p>Cards with categories and search, two quiz modes, hints you pay for with coins you earn, and stats. It can also write cards from text you paste, with your own AI key.</p>
         </div>
         <div class="fact-block">
           <h2>My role</h2>
-          <p>Product idea, UX, the rules for when a card comes back, and the testing below. The code was written with an AI assistant (Claude).</p>
+          <p>I decided how it works and when a card comes back, and I chose the design direction in each pass. Claude Cowork, in the Claude desktop app, wrote the code; later changes were made with Claude Code.</p>
         </div>
         <div class="fact-block">
-          <h2>Proof</h2>
-          <p>Colors checked against the WCAG AA contrast rule by calculation, in light and dark mode · <a href="https://github.com/AlexandraMoldovan95/flashcards/tree/main/tests" target="_blank" rel="noopener">34 unit tests</a> on every push · a hostile import file tested before and after a fix.</p>
+          <h2>Result</h2>
+          <p>The unit tests found two bugs in the AI-written code, and both are fixed.</p>
         </div>
         <div class="fact-block">
           <h2>Status</h2>
-          <p>Live · MIT · source on GitHub.</p>
+          <p>Live, free and open source.</p>
         </div>
       </div>
     </div>
@@ -79,42 +78,36 @@
   <section class="case-study" id="case-study">
     <div class="wrap">
       <div class="section-head">
-        <h2>Design case study: three passes to a calm study tool</h2>
+        <h2>Paper and ink</h2>
         <p>
-          The interface has two jobs that pull against each other: be inviting enough to come back
-          to every day, and stay quiet enough that the card is the only thing that matters.
+          A study app has two jobs that pull against each other. It should be pleasant enough to
+          open every day, and quiet enough that the card is all you look at. It took three passes
+          to get there.
         </p>
       </div>
 
       <div class="case-step">
-        <h3>Pass 1: remove the default look</h3>
+        <h3>Pass 1: away from the default look</h3>
         <p>
-          The first version used indigo (#4f46e5), the color nearly every AI-generated interface
-          starts with. A UI audit flagged it. I chose a look that feels like studying, not
-          software: a warm paper background and one dark teal "ink" accent, with Georgia for
-          headings and the system font for the rest.
-        </p>
-        <p>
-          The audit also found an accessibility bug: white text on the Ok and Easy buttons failed
-          the WCAG AA contrast minimum, some of it under 2:1. One color was doing two jobs, text and
-          button background. I split it into two sets of variables and checked every pair by
-          calculation, not by eye.
+          The first version used indigo, the colour almost every AI-generated interface starts with.
+          A design review flagged it, and I chose a look that feels like studying: a warm paper
+          background, one dark teal "ink" colour, and a classic serif for headings. The same review
+          found white text on two grade buttons that was too hard to read. That was fixed, and
+          every colour pair was checked with a calculation.
         </p>
         <figure class="case-figure">
           <img src="../images/flashcards-case/1-paper-and-ink.webp" width="440" height="296" loading="lazy"
                alt="A flashcard on a warm paper background with red, amber and green grade buttons and a dark teal button">
-          <figcaption>Pass 1: paper, teal ink, grade buttons that pass AA. The app was in Romanian at the time; the labels here are translated.</figcaption>
+          <figcaption>Pass 1: paper, teal ink and readable grade buttons. The app was in Romanian then; the labels here are translated.</figcaption>
         </figure>
       </div>
 
       <div class="case-step">
-        <h3>Pass 2: "too monotone", so color gets a job</h3>
+        <h3>Pass 2: colour with a job</h3>
         <p>
-          The single accent fixed the "AI look" but felt flat, with nothing to tell subjects apart
-          at a glance. So color got a job: a 7-color "highlighter" palette, one color per category.
-          Badges use soft tints with normal text on top; the vivid colors are decoration only,
-          never behind text. I also tried a "student notebook" theme: ruled paper, washi tape,
-          rotated sticky notes and a handwriting font.
+          One colour fixed the AI look but felt flat: nothing told the subjects apart at a glance.
+          So each category got its own highlighter colour. I also tried a "student notebook" theme,
+          with ruled paper, washi tape, tilted sticky notes and a handwriting font.
         </p>
         <figure class="case-figure">
           <img src="../images/flashcards-case/2-notebook-theme.webp" width="990" height="395" loading="lazy"
@@ -124,14 +117,13 @@
       </div>
 
       <div class="case-step">
-        <h3>Pass 3: keep the system, cut the costume</h3>
+        <h3>Pass 3: keep the system, drop the costume</h3>
         <p>
-          Before publishing, I asked for an audit from an employer's point of view. It was clear:
-          the notebook theme read as a student demo, not a product. I kept what carried meaning
-          (category colors, paper and ink, the type pairing) and removed what was only costume: the
-          textures, the tape, the rotations and the handwriting font. I also rejected a "pulse, then
-          next card" animation on the grade buttons: it would have put a timer into the step that
-          decides when the card comes back.
+          Before publishing, I asked for a review from an employer's point of view. The answer was
+          clear: the notebook looked like a student demo. I kept what carried meaning, the category
+          colours and the paper and ink, and removed the rest. I also said no to an animation on the
+          grade buttons, because it would have added a delay to the step that decides when a card
+          comes back. A later review made the first screen offer a sample deck instead of an empty form.
         </p>
         <div class="case-pair">
           <figure class="case-figure">
@@ -145,54 +137,32 @@
         </div>
         <p class="case-caption">Pass 3: today's app, the card list and the quiz.</p>
       </div>
-
-      <div class="case-step">
-        <h3>Design iteration (November 2026)</h3>
-        <p>
-          A design review found three problems, all fixed: the first screen was an empty form, so it
-          now offers a one-click sample deck; two inputs cut off their placeholders ("Category
-          (default: G…"), so they now sit two per row; and the headings skipped a level.
-        </p>
-      </div>
     </div>
   </section>
 
   <section class="case-study" id="testing">
     <div class="wrap">
       <div class="section-head">
-        <h2>How I tested it</h2>
+        <h2>What testing found</h2>
         <p>
-          The 34 unit tests check the app's logic: when a card comes back, the hints, imported decks
-          and reading the AI's reply. GitHub runs them on every push. To check the tests
-          themselves, I broke two scheduling rules in a copy of the code, and 3 tests failed.
+          Unit tests check the app's logic: when a card comes back, the hints, imported decks and
+          reading the AI's reply. They run on every change, and they found two bugs:
         </p>
       </div>
 
       <div class="case-step">
-        <h3>Two bugs the tests found</h3>
         <ul class="case-list">
-          <li><strong>A crash after grading Easy about 15 times in a row.</strong> It can happen in "All cards" practice. The wait grew until the next date passed the largest date JavaScript can hold, and grading failed with "Invalid time value". The wait is now capped at 365 days.</li>
-          <li><strong>Hints that gave the whole answer away.</strong> A hint should never show the full answer, but one- and two-letter answers were fully visible in the level-2 hint. One letter now always stays hidden.</li>
+          <li>Grading the same card Easy about 15 times in a row crashed the app, because the next review date grew past what the browser can store. The wait between reviews now stops at a year.</li>
+          <li>A hint could give away a one- or two-letter answer completely. Now one letter always stays hidden.</li>
         </ul>
       </div>
 
       <div class="case-step">
         <h3>A deck file that could run code</h3>
         <p>
-          You can import a deck from a file. An automated security review pointed out that text
-          inside such a file could run as code in the page (an attack known as XSS). I tested it
-          with a hostile deck: the old version ran all three injected pieces. The fix escapes
-          quotes, accepts only real images and only dates that look like dates. The same deck now
-          runs nothing and shows its text as plain text.
-        </p>
-      </div>
-
-      <div class="case-step">
-        <h3>A reply that got cut off</h3>
-        <p>
-          For a long document, the AI's reply could hit its size limit before the card list was
-          finished, because the model's thinking counts toward the limit. You saw only "could not
-          parse the response". The limit is now higher and a cut-off reply says so.
+          You can import a deck from a file. An automated security review showed that text inside
+          such a file could run as code in the page. The fix was tested with a hostile deck: before,
+          all three hidden pieces of code ran; after, none did.
         </p>
       </div>
     </div>
@@ -203,33 +173,31 @@
       <div class="section-head">
         <h2>How it's built</h2>
         <p>
-          Plain HTML, CSS and JavaScript: no framework, no build step, no backend. Cards live in the
-          browser's local storage. The optional AI feature calls the Anthropic API straight from
-          your browser with a key you provide; the key stays on your device.
+          Plain HTML, CSS and JavaScript, with no server. Your cards are saved in your browser. The
+          AI feature calls Anthropic straight from your browser with your own key, and the cards
+          Claude drafts join the deck only after you confirm each one. The answer isn't in the page
+          until you press "Show answer", so nobody can peek.
+        </p>
+        <p>
+          The full notes are on <a href="https://github.com/AlexandraMoldovan95/flashcards#readme" target="_blank" rel="noopener">GitHub</a>: the scheduling rules, the tests and the security fixes.
         </p>
       </div>
-      <ul class="highlight-list">
-        <li><strong>Category colors aren't stored.</strong> Each color is worked out from the category's name, so two devices always show the same colors.</li>
-        <li><strong>The answer isn't in the page until you ask.</strong> "Show Answer" is what puts it there, so you can't peek by inspecting the page.</li>
-        <li><strong>No coin farming.</strong> In "All cards" practice a card earns coins only once a day, so you can't regrade one card in a loop for endless coins.</li>
-        <li><strong>AI cards are reviewed.</strong> Claude drafts question and answer pairs, but nothing joins the deck until you confirm each one.</li>
-      </ul>
       <div class="stack-row">
-        <span class="chip">HTML5 / CSS3</span>
-        <span class="chip">Vanilla JavaScript</span>
-        <span class="chip">LocalStorage</span>
-        <span class="chip">Anthropic API (BYOK)</span>
+        <span class="chip">HTML &amp; CSS</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">Local storage</span>
+        <span class="chip">Anthropic API</span>
       </div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
-      <div class="section-head"><h2>What I haven't done yet</h2></div>
+      <div class="section-head"><h2>What I'd do next</h2></div>
       <ul class="case-list">
-        <li>No usability testing with other people. The design decisions came from my own use, audits and reviews. Next step: watch two or three students use it for a week.</li>
-        <li>The unit tests cover the logic, not the screens. I checked the AI feature with the requests answered locally, so the real service wasn't called.</li>
-        <li>Only the Back to top button follows the system "reduce motion" setting; the other animations (the tab fade, the answer reveal) still play.</li>
+        <li>Watch two or three students use it for a week.</li>
+        <li>Make every animation follow the system "reduce motion" setting. Today only the Back to top button does.</li>
+        <li>Test the screens automatically too. Today the tests cover the logic only.</li>
       </ul>
     </div>
   </section>

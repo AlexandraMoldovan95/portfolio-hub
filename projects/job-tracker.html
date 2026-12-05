@@ -4,18 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Job Tracker - Alexandra Moldovan</title>
-<meta name="description" content="A job application tracker where each account sees only its own data, tested from a second account: 10 of 10 isolation checks passed.">
+<meta name="description" content="A job application tracker where each account sees only its own data, tested from a second account, with a neon look that stays easy to read.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Alexandra Moldovan - Portfolio">
 <meta property="og:url" content="https://alexandra-moldovan.netlify.app/projects/job-tracker.html">
 <meta property="og:title" content="Job Tracker - Alexandra Moldovan">
-<meta property="og:description" content="A job application tracker where each account sees only its own data, tested from a second account: 10 of 10 isolation checks passed.">
+<meta property="og:description" content="A job application tracker where each account sees only its own data, tested from a second account, with a neon look that stays easy to read.">
 <meta property="og:image" content="https://job-tracker-69cc42.netlify.app/og-cover.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Job Tracker - Alexandra Moldovan">
-<meta name="twitter:description" content="A job application tracker where each account sees only its own data, tested from a second account: 10 of 10 isolation checks passed.">
+<meta name="twitter:description" content="A job application tracker where each account sees only its own data, tested from a second account, with a neon look that stays easy to read.">
 <meta name="twitter:image" content="https://job-tracker-69cc42.netlify.app/og-cover.jpg">
 <link rel="canonical" href="https://alexandra-moldovan.netlify.app/projects/job-tracker.html">
 
@@ -47,7 +47,6 @@
       <div class="detail-actions">
         <a href="https://job-tracker-69cc42.netlify.app/" class="btn btn-accent" target="_blank" rel="noopener">Live demo</a>
         <a href="https://github.com/AlexandraMoldovan95/job-tracker" class="btn btn-ghost" target="_blank" rel="noopener">View on GitHub</a>
-        <a href="#case-study" class="btn btn-ghost">Design case study</a>
       </div>
 
       <div class="detail-media">
@@ -58,19 +57,19 @@
       <div class="facts-grid">
         <div class="fact-block">
           <h2>What it does</h2>
-          <p>Companies, applications with their status, a dashboard (response rate, top companies), resume versions you can export, and deleting your account with everything in it.</p>
+          <p>Companies, applications and where each one stands, a dashboard, resume versions you can export, and a button that deletes your account with everything in it.</p>
         </div>
         <div class="fact-block">
           <h2>My role</h2>
-          <p>Product idea, UX, the privacy rules (which account may read or change which rows) and the testing below. The code was written with an AI assistant (Claude).</p>
+          <p>I decided what it does and which account may see or change which data, and I tested that from a second account. Claude Cowork, in the Claude desktop app, wrote the code; later changes were made with Claude Code.</p>
         </div>
         <div class="fact-block">
-          <h2>Proof</h2>
-          <p>10 of 10 data-isolation checks · 7 + 13 delete-account checks · <a href="https://github.com/AlexandraMoldovan95/job-tracker/blob/main/tests/logic.test.js" target="_blank" rel="noopener">19 unit tests</a> on every push.</p>
+          <h2>Result</h2>
+          <p>A second account couldn't read, change or delete anything in mine: 10 of 10 checks passed.</p>
         </div>
         <div class="fact-block">
           <h2>Status</h2>
-          <p>Live · MIT · source on GitHub.</p>
+          <p>Live, free and open source.</p>
         </div>
       </div>
     </div>
@@ -79,17 +78,16 @@
   <section class="case-study" id="testing">
     <div class="wrap">
       <div class="section-head">
-        <h2>How I tested it</h2>
+        <h2>Your data stays yours</h2>
         <p>
           The biggest risk in an app with accounts is one person seeing someone else's data. Hiding
-          it in the interface isn't enough, so the rules live in the database (Supabase Row Level
-          Security). I tested them from outside the app: direct database calls from a second,
-          throwaway account (B), against a company I had created with my own account (A).
+          it in the interface isn't enough, so the rules live in the database itself. I tested them
+          from the outside, with a second, throwaway account trying to reach the data in mine.
         </p>
       </div>
 
       <div class="case-step">
-        <h3>Data isolation: 10 of 10 checks passed</h3>
+        <h3>A second account tried to get in</h3>
         <p>
           In plain words: account B tried to read, change and delete my data and was refused every
           time, while it could still save and delete its own.
@@ -100,11 +98,11 @@
               <tr><th scope="col">What account B tried</th><th scope="col">Expected</th><th scope="col">Result</th><th scope="col">Checks</th></tr>
             </thead>
             <tbody>
-              <tr><td>Read A's companies, applications and resume versions</td><td>nothing</td><td>empty</td><td>3</td></tr>
-              <tr><td>Find A's company by its name</td><td>not found</td><td>empty</td><td>1</td></tr>
-              <tr><td>Rename or delete A's company</td><td>0 rows changed</td><td>0 rows</td><td>2</td></tr>
-              <tr><td>Save a company in A's name</td><td>refused</td><td>refused (HTTP 403)</td><td>1</td></tr>
-              <tr><td>Control: save and delete a company of its own</td><td>allowed</td><td>1 row each</td><td>2</td></tr>
+              <tr><td>Read my companies, applications and resume versions</td><td>nothing</td><td>empty</td><td>3</td></tr>
+              <tr><td>Find my company by its name</td><td>not found</td><td>empty</td><td>1</td></tr>
+              <tr><td>Rename or delete my company</td><td>nothing changed</td><td>nothing changed</td><td>2</td></tr>
+              <tr><td>Save a company in my name</td><td>refused</td><td>refused</td><td>1</td></tr>
+              <tr><td>Control: save and delete a company of its own</td><td>allowed</td><td>allowed</td><td>2</td></tr>
               <tr><td>Read companies with no login at all</td><td>nothing</td><td>empty</td><td>1</td></tr>
             </tbody>
             <tfoot>
@@ -113,11 +111,9 @@
           </table>
         </div>
         <p>
-          Run on the live project on 24 November 2026. The control row matters: it shows the
-          refusals come from who owns the row, not from a setup that refuses everything. Deleting
-          an account was tested the same way, with 7 checks through the API and 13 in the browser,
-          all passed, including that the deleted account can't log in again and that its rows are
-          really gone, not just hidden.
+          The control row matters: it shows the refusals come from who owns the data, and not from a
+          setup that refuses everything. Deleting an account was tested the same way: the deleted
+          account can't log in again, and its data is really gone.
           <a href="https://github.com/AlexandraMoldovan95/job-tracker/blob/main/docs/security-checks.md" target="_blank" rel="noopener">Every check and its result</a>.
         </p>
       </div>
@@ -125,9 +121,9 @@
       <div class="case-step">
         <h3>What testing and reviews found</h3>
         <ul class="case-list">
-          <li><strong>A gap in the database rules, found in an AI code review I asked for.</strong> An application could be attached to another user's company through a direct API call. The rule now also checks that the company is yours (25 November 2026). Checked by reading the rule; not yet re-tested with two accounts on the live project.</li>
-          <li><strong>A bug found while writing the unit tests.</strong> A resume named with spaces only was exported as ".html", with no name. Fixed.</li>
-          <li><strong>A form that could lose your typing.</strong> A click outside a form closed it, so selecting text with the mouse could throw away what you had typed. Clicking outside no longer closes it, and unsaved changes are marked.</li>
+          <li>An AI code review I asked for found a gap in the database rules: an application could be attached to another person's company. The rule now checks that the company is yours. I checked the new rule by reading it; it still needs a test with two accounts.</li>
+          <li>Writing the unit tests found a small bug: a resume named only with spaces was exported with no file name.</li>
+          <li>A click outside a form closed it and could throw away what you had typed. Now the form stays open, and unsaved changes are marked.</li>
         </ul>
       </div>
     </div>
@@ -136,39 +132,37 @@
   <section class="case-study" id="case-study">
     <div class="wrap">
       <div class="section-head">
-        <h2>Design case study: a neon theme that still reads like a tool</h2>
+        <h2>Neon, but readable</h2>
         <p>
-          A job tracker usually looks generic. I wanted this one to be memorable, but it's a tool you
-          open every day to read your own data, so the look can't get in the way of reading.
+          A job tracker usually looks generic. I wanted this one to be memorable, but you open it
+          every day to read your own data, so the look can't get in the way.
         </p>
       </div>
 
       <div class="case-step">
-        <h3>Start from a style, then tone it down</h3>
+        <h3>Toned down for daily use</h3>
         <p>
-          I started from a vaporwave/outrun style (near-black purple, neon cyan and magenta, slanted
-          buttons, CRT scanlines) and toned it down for real data: subtler scanlines, the button
-          slant cut from 12° to 6°, status badges as neon outlines instead of filled pills, and error
-          messages on black instead of light grey on neon red. The exported resume stays plain,
-          because it goes to real employers. Later came a daytime version of the same look, with
-          every text meeting WCAG AA contrast in both themes.
+          I started from a vaporwave style, with near-black purple, neon cyan and magenta, slanted
+          buttons and old-TV scanlines. Then I toned it down for real data: fainter scanlines, a
+          smaller slant, outlined status badges and error messages that are easy to read. The
+          exported resume stays plain, because it goes to employers. Later came a daytime version
+          of the same look.
         </p>
       </div>
 
       <div class="case-step">
-        <h3>Design iteration (November 2026)</h3>
+        <h3>The demo comes first</h3>
         <p>
           A design review pointed at the login screen: a visitor without an account had to find
-          "Login demo" under the real login. The demo is now the first, filled button. The inputs
-          moved from pure black boxes onto the card's surface, and placeholder text went from 1.97:1
-          to 6.56:1 contrast.
+          "Login demo" under the real login. Now the demo is the first button, and the input fields
+          are easier to read.
         </p>
         <figure class="case-figure">
           <img class="shot-light" src="../images/job-tracker-case/login-after.webp" width="456" height="734" loading="lazy"
                alt="The login screen by day: a filled teal Login demo button first, then the real login with light input fields">
           <img class="shot-dark" src="../images/job-tracker-case/login-after-dark.webp" width="456" height="734" loading="lazy"
                alt="The login screen at night: a filled cyan Login demo button first, then the real login with purple input fields">
-          <figcaption>The login screen now: the demo first, the inputs on the card's surface.</figcaption>
+          <figcaption>The login screen now: the demo first.</figcaption>
         </figure>
       </div>
     </div>
@@ -179,20 +173,19 @@
       <div class="section-head">
         <h2>How it's built</h2>
         <p>
-          Plain HTML, CSS and JavaScript, with no framework or build step, talking directly to
-          Supabase (a hosted Postgres database with login).
+          Plain HTML, CSS and JavaScript, talking straight to Supabase, a hosted database with
+          login. The key in the page is public on purpose; the database rules tested above are what
+          protect the data. "Support the project" opens a Stripe checkout in test mode, so no real
+          money moves. The app can be installed like a phone or desktop app.
+        </p>
+        <p>
+          The full notes are on <a href="https://github.com/AlexandraMoldovan95/job-tracker#readme" target="_blank" rel="noopener">GitHub</a>: the database rules, the security checks and the unit tests.
         </p>
       </div>
-      <ul class="highlight-list">
-        <li><strong>The key in the page is public by design.</strong> Supabase's publishable key is meant to be seen; what protects the data is the database rules tested above.</li>
-        <li><strong>A payment flow shown, not faked.</strong> "Support the project" opens a real Stripe checkout in test mode: no live key anywhere, so no real charge can happen.</li>
-        <li><strong>Security headers from the server.</strong> A Content-Security-Policy sent by Netlify, with no inline scripts or styles allowed, against injected scripts and clickjacking.</li>
-        <li><strong>Installable, without a stale copy.</strong> It installs like an app and shows an offline screen, but doesn't keep a cached copy of the app, so nobody gets stuck on an old version after an update.</li>
-      </ul>
       <div class="stack-row">
-        <span class="chip">Supabase (Postgres + Auth + RLS)</span>
-        <span class="chip">Vanilla JavaScript</span>
-        <span class="chip">PWA / Service Worker</span>
+        <span class="chip">Supabase (database + login)</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">Installable web app</span>
         <span class="chip">Netlify</span>
       </div>
     </div>
@@ -200,11 +193,11 @@
 
   <section>
     <div class="wrap">
-      <div class="section-head"><h2>What I haven't done yet</h2></div>
+      <div class="section-head"><h2>What I'd do next</h2></div>
       <ul class="case-list">
-        <li>No usability testing with job seekers. The changes above came from my own use and from reviews.</li>
-        <li>The isolation and delete-account checks ran once; nothing re-runs them after a change to the rules. Next step: save them as a script that runs after every change to the rules, and run it first for the rule fixed on 25 November.</li>
-        <li>Some labels on phones are still small (about 11 px).</li>
+        <li>Test it with people who are looking for a job.</li>
+        <li>Turn the account checks into a script that runs after every change to the rules, starting with the rule fixed after the review.</li>
+        <li>Make the smallest labels on phones bigger.</li>
       </ul>
     </div>
   </section>

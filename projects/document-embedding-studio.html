@@ -4,18 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Document Embedding Studio - Alexandra Moldovan</title>
-<meta name="description" content="Search your own documents by meaning and get answers that point to the passages they came from. Runs on your computer; 72 automated tests.">
+<meta name="description" content="Search your own documents by meaning and get answers that list the passages they came from. The files are prepared on your own computer.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Alexandra Moldovan - Portfolio">
 <meta property="og:url" content="https://alexandra-moldovan.netlify.app/projects/document-embedding-studio.html">
 <meta property="og:title" content="Document Embedding Studio - Alexandra Moldovan">
-<meta property="og:description" content="Search your own documents by meaning and get answers that point to the passages they came from. Runs on your computer; 72 automated tests.">
+<meta property="og:description" content="Search your own documents by meaning and get answers that list the passages they came from. The files are prepared on your own computer.">
 <meta property="og:image" content="https://alexandra-moldovan.netlify.app/images/document-embedding-studio-og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Document Embedding Studio - Alexandra Moldovan">
-<meta name="twitter:description" content="Search your own documents by meaning and get answers that point to the passages they came from. Runs on your computer; 72 automated tests.">
+<meta name="twitter:description" content="Search your own documents by meaning and get answers that list the passages they came from. The files are prepared on your own computer.">
 <meta name="twitter:image" content="https://alexandra-moldovan.netlify.app/images/document-embedding-studio-og.jpg">
 <link rel="canonical" href="https://alexandra-moldovan.netlify.app/projects/document-embedding-studio.html">
 
@@ -43,11 +43,10 @@
       <a href="../index.html#portfolio" class="back-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Back to portfolio</a>
       <div class="eyebrow">AI app · Documents · Local-first</div>
       <h1>Document Embedding Studio</h1>
-      <p class="detail-pitch">Search your own files by meaning, not just by exact words, and ask questions that are answered from what is in them, with the source passages listed. Everything runs on your computer; nothing leaves it unless you add your own key for the optional chat. The demo uses three invented sample documents: try a search, then ask a question.</p>
+      <p class="detail-pitch">Search your own files by meaning, even when you don't remember the exact words, and ask questions that are answered from what is in them, with the source passages listed. Everything runs on your computer; nothing leaves it unless you add your own key for the optional chat. The demo uses three invented sample documents: try a search, then ask a question.</p>
       <div class="detail-actions">
         <a href="https://document-embedding-studio-demo-88c9c6.netlify.app" class="btn btn-accent" target="_blank" rel="noopener">Live demo</a>
         <a href="https://github.com/AlexandraMoldovan95/document-embedding-studio" class="btn btn-ghost" target="_blank" rel="noopener">View on GitHub</a>
-        <a href="#how-it-works" class="btn btn-ghost">How it works</a>
       </div>
 
       <div class="detail-media">
@@ -76,7 +75,7 @@
             <rect x="0" y="84" width="90" height="34" rx="7" fill="var(--surface)" stroke="var(--accent)" stroke-width="2.5"/>
           </g>
           <text x="355" y="410" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="22" font-weight="600" fill="var(--text)">Chunks</text>
-          <text x="355" y="434" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" fill="var(--text-muted)">overlapping windows</text>
+          <text x="355" y="434" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" fill="var(--text-muted)">overlapping pieces</text>
           <path d="M 440 300 L 482 300" stroke="var(--text-muted)" stroke-width="2.5" marker-end="url(#arrowhead2)"/>
           <g transform="translate(520,240)">
             <circle cx="60" cy="60" r="58" fill="none" stroke="var(--border)" stroke-width="2"/>
@@ -91,7 +90,7 @@
             <line x1="60" y1="60" x2="25" y2="90" stroke="var(--accent)" stroke-width="1.5" opacity="0.6"/>
           </g>
           <text x="580" y="410" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="22" font-weight="600" fill="var(--text)">Embed</text>
-          <text x="580" y="434" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" fill="var(--text-muted)">local model, 384-dim</text>
+          <text x="580" y="434" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" fill="var(--text-muted)">small local model</text>
           <path d="M 668 300 L 710 300" stroke="var(--text-muted)" stroke-width="2.5" marker-end="url(#arrowhead2)"/>
           <g transform="translate(740,235)">
             <path d="M0 18 a60 18 0 1 0 120 0 a60 18 0 1 0 -120 0" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
@@ -112,19 +111,19 @@
       <div class="facts-grid">
         <div class="fact-block">
           <h2>What it does</h2>
-          <p>You drop in PDF, Word, Markdown or text files. The app reads them, splits them into small overlapping pieces and lets you search the pieces by meaning or ask questions about them.</p>
+          <p>You drop in PDF, Word, Markdown or text files. The app splits them into small pieces, so you can search them by meaning or ask questions about them.</p>
         </div>
         <div class="fact-block">
           <h2>My role</h2>
-          <p>The product: what the app does, how it handles files and keys, and what the tests must cover. The code was written with an AI assistant (Claude).</p>
+          <p>I decided what the app does, how it handles files and keys, and what the tests must cover. Claude Cowork, in the Claude desktop app, wrote the code; later changes were made with Claude Code.</p>
         </div>
         <div class="fact-block">
-          <h2>Proof</h2>
-          <p>72 automated tests that run offline · a hole found and closed so other websites can't read the container panel, with tests for it.</p>
+          <h2>Result</h2>
+          <p>72 automated tests, all passing, from reading a file to the chat.</p>
         </div>
         <div class="fact-block">
           <h2>Status</h2>
-          <p>MIT · source on GitHub. The real app runs on your computer with Docker; the live demo is a sample-data walkthrough.</p>
+          <p>Free and open source. The full app runs on your computer with Docker; the live demo is a walkthrough with sample data.</p>
         </div>
       </div>
     </div>
@@ -133,56 +132,38 @@
   <section class="case-study" id="how-it-works">
     <div class="wrap">
       <div class="section-head">
-        <h2>How it works, and what I checked</h2>
+        <h2>Answers you can check</h2>
         <p>
-          An AI answering from memory can sound sure and be wrong. Here you can check each answer
-          against the passages it came from.
+          An AI answering from memory can sound sure and be wrong. Here, every answer comes with the
+          passages it was built from, so you can check it yourself.
         </p>
       </div>
 
       <div class="case-step">
         <h3>Search by meaning</h3>
         <p>
-          A normal search finds the exact words you typed. Here, the app turns each piece of a
-          document into numbers that capture its meaning, using a small AI model that runs on your
-          own machine, so a question can find a passage that uses different words. No paid key is
-          needed for this part.
+          A normal search finds the exact words you typed. This app turns each piece of a document
+          into numbers that capture its meaning, with a small AI model that runs on your own
+          computer. So a question can find a passage that says the same thing in other words. This
+          part needs no paid key.
         </p>
       </div>
 
       <div class="case-step">
         <h3>Answers that show their sources</h3>
         <p>
-          In the optional chat, the best-matching passages are sent to the AI provider you choose
-          (OpenAI, Anthropic or Gemini) with the instruction to answer only from them. The passages
-          are listed under the answer. You bring your own key; it stays in that browser tab and is
-          not written to disk.
+          In the optional chat, the best-matching passages go to the AI service you choose (OpenAI,
+          Anthropic or Gemini), with the instruction to answer only from them. The passages are
+          listed under the answer. You bring your own key, and it stays in that browser tab.
         </p>
       </div>
 
       <div class="case-step">
-        <h3>Decisions I made and why</h3>
+        <h3>Small decisions that matter</h3>
         <ul class="case-list">
-          <li><strong>Files are checked three ways before they are read:</strong> the extension, the declared file type and the first bytes of the file. A renamed .exe is refused even if it says it is a PDF.</li>
-          <li><strong>Pieces overlap, and cuts avoid the middle of a word.</strong> A cut moves back to a paragraph break, then a sentence end, so an idea is less likely to be split in two.</li>
+          <li>A file is checked three ways before it is read, so a program renamed to look like a PDF is refused.</li>
+          <li>Documents are cut into overlapping pieces, at a paragraph or sentence break where possible, so an idea is less likely to be split in two.</li>
         </ul>
-      </div>
-
-      <div class="case-step">
-        <h3>What the tests cover: 72, counted</h3>
-        <p>
-          I counted 62 test functions in the repo's backend tests folder. Some run several times
-          with different inputs, which makes 72 test cases. Their coverage:
-        </p>
-        <ul class="case-list">
-          <li>Splitting text, including the edge case where the overlap is one character smaller than the piece, which must not loop forever.</li>
-          <li>Reading each file type, and refusing wrong, empty, damaged or renamed files.</li>
-          <li>Uploading, searching and collections, including that stored data survives a restart.</li>
-          <li>Chat with all three providers and a wrong key, and the container panel. The AI call and Docker are replaced by stand-ins, so the suite runs offline.</li>
-        </ul>
-        <p>
-          They last ran on 25 November 2026, all 72 passing. Nothing runs them automatically on every change yet.
-        </p>
       </div>
     </div>
   </section>
@@ -190,13 +171,18 @@
   <section class="case-study" id="found">
     <div class="wrap">
       <div class="section-head">
-        <h2>What testing and reviews found</h2>
+        <h2>What testing found</h2>
+        <p>
+          The automated tests cover reading each file type, splitting text, search, the chat with
+          all three AI services, and what survives a restart. They run offline, with stand-ins for
+          the AI and for Docker. Reviews and tests also found three problems:
+        </p>
       </div>
       <div class="case-step">
         <ul class="case-list">
-          <li><strong>Another website could read the container panel.</strong> The panel shows the app's own Docker containers over a WebSocket, and the browser's usual cross-site protection (CORS) doesn't cover WebSockets, so any site open in the same browser could have read that list. The server now refuses unknown origins (25 November 2026). Two tests cover it, and with the check removed on a scratch copy the refusal test fails, so it really guards the fix.</li>
-          <li><strong>The app was reachable from other devices on the network.</strong> The Docker setup now publishes its ports on this computer only.</li>
-          <li><strong>A wrong test count in my own docs.</strong> The README said 71. Counting the test functions and their repeated cases gave 70, and I corrected it everywhere. Two later tests brought it to 72.</li>
+          <li>Another website open in the same browser could read the app's container panel. The server now refuses unknown websites, and two tests cover it.</li>
+          <li>The app could be reached from other devices on the network. Now it only answers on this computer.</li>
+          <li>My own README had the wrong number of tests: it said 71, and a recount gave 70. I corrected it everywhere.</li>
         </ul>
       </div>
     </div>
@@ -207,16 +193,14 @@
       <div class="section-head">
         <h2>How it's built</h2>
         <p>
-          Two parts that talk to each other: a Python backend (FastAPI) that does the work, and a
-          web page (Next.js with TypeScript) you use in the browser. Both run in Docker, a way to
-          package an app so it runs the same on any computer.
+          A Python backend (FastAPI) does the work, and a web page (Next.js) is what you use. Both
+          run in Docker, which packages an app so it runs the same on any computer. Each step in
+          the diagram at the top is a separate part, and the stored data survives a restart.
+        </p>
+        <p>
+          The full notes are on <a href="https://github.com/AlexandraMoldovan95/document-embedding-studio#readme" target="_blank" rel="noopener">GitHub</a>: the list of tests, the security notes and the Docker setup.
         </p>
       </div>
-      <ul class="highlight-list">
-        <li><strong>The pipeline is separate steps.</strong> Reading, splitting, turning text into numbers ("embedding", done with a small local model) and storing them (in ChromaDB, a database made for this) are independent parts joined by one function. The diagram at the top of the page shows the flow.</li>
-        <li><strong>Data survives restarts.</strong> The stored numbers and the downloaded model live in named Docker volumes, because a container's own storage is thrown away when it stops.</li>
-        <li><strong>The privilege trade-off is written down.</strong> To show container stats, the backend gets read access to the Docker socket, which in principle can control any container on the machine. The README says so and why it is acceptable for a single-user setup on your own computer.</li>
-      </ul>
       <div class="stack-row">
         <span class="chip">FastAPI / Python</span>
         <span class="chip">Next.js / TypeScript</span>
@@ -229,11 +213,11 @@
 
   <section>
     <div class="wrap">
-      <div class="section-head"><h2>What I haven't done yet</h2></div>
+      <div class="section-head"><h2>What I'd do next</h2></div>
       <ul class="case-list">
-        <li>The live demo is not the real app. It runs on sample data and scores matches by shared words, with no AI model. The real app needs a long-running Python process and Docker access that simple hosting doesn't give, so it only runs on your computer.</li>
-        <li>The chat tests use stand-ins for the AI providers. I haven't tested against the real services, and I haven't measured how good the search results are.</li>
-        <li>The backend container still runs as root. Scanned PDFs are refused, not read with OCR (text recognition from images). Uploading the same file twice creates a second copy.</li>
+        <li>Put the full app online. It needs Docker and a Python program that keeps running, so today it runs only on your computer, and the live demo uses sample data.</li>
+        <li>Test the chat against the real AI services, and measure how good the search results are.</li>
+        <li>Read scanned PDFs too, with text recognition.</li>
       </ul>
     </div>
   </section>
