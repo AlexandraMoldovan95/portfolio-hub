@@ -4,19 +4,21 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Note Organizer - Alexandra Moldovan</title>
-<meta name="description" content="An offline notes app for Windows (Python/Tkinter) with an Android companion (Kotlin) - rich notes, tables, calendar.">
+<meta name="description" content="A notes app for Windows 11 that works offline, in the Microsoft Store, built with an AI coding agent and tested by hand before every release.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Alexandra Moldovan - Portfolio">
 <meta property="og:url" content="https://alexandra-moldovan.netlify.app/projects/note-organizer.html">
 <meta property="og:title" content="Note Organizer - Alexandra Moldovan">
-<meta property="og:description" content="An offline notes app for Windows (Python/Tkinter) with an Android companion (Kotlin) - rich notes, tables, calendar.">
+<meta property="og:description" content="A notes app for Windows 11 that works offline, in the Microsoft Store, built with an AI coding agent and tested by hand before every release.">
 <meta property="og:image" content="https://note-organizer-8f7772.netlify.app/img/social-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Note Organizer's main window: a list of notes beside a note holding a weekly meal plan as a table.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Note Organizer - Alexandra Moldovan">
-<meta name="twitter:description" content="An offline notes app for Windows (Python/Tkinter) with an Android companion (Kotlin) - rich notes, tables, calendar.">
+<meta name="twitter:description" content="A notes app for Windows 11 that works offline, in the Microsoft Store, built with an AI coding agent and tested by hand before every release.">
 <meta name="twitter:image" content="https://note-organizer-8f7772.netlify.app/img/social-card.png">
+<meta name="twitter:image:alt" content="Note Organizer's main window: a list of notes beside a note holding a weekly meal plan as a table.">
 <link rel="canonical" href="https://alexandra-moldovan.netlify.app/projects/note-organizer.html">
 
 <script src="../theme-init.js"></script>
@@ -41,11 +43,12 @@
   <section class="detail-hero">
     <div class="wrap">
       <a href="../index.html#portfolio" class="back-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Back to portfolio</a>
-      <div class="eyebrow">Python · Tkinter · Kotlin · Windows &amp; Android</div>
+      <div class="eyebrow">Windows &amp; Android app · Python · Kotlin · QA</div>
       <h1>Note Organizer</h1>
-      <p class="detail-pitch">An offline notes app for Windows, with an Android companion on the way - rich notes with tables and checklists, notes that repeat, and a calendar that shows them. No account, no cloud, no network calls: everything stays on your own device, and a share code is the only thing that ever moves between them.</p>
+      <p class="detail-pitch">My largest project, built on my own outside the course. It is a notebook for Windows 11 and Android that asks for no account and no internet connection, and it is published in the Microsoft Store. The project site tells the whole story, with demos of both apps you can try in the browser.</p>
       <div class="detail-actions">
-        <a href="https://note-organizer-8f7772.netlify.app/" class="btn btn-accent" target="_blank" rel="noopener">Live demo</a>
+        <a href="https://note-organizer-8f7772.netlify.app/" class="btn btn-accent" target="_blank" rel="noopener">Visit the project site</a>
+        <a href="https://note-organizer-8f7772.netlify.app/demo/" class="btn btn-ghost" target="_blank" rel="noopener">Try the demo</a>
         <a href="https://apps.microsoft.com/detail/9NBS2548QTXF" class="btn btn-ghost" target="_blank" rel="noopener">Microsoft Store</a>
         <a href="https://github.com/AlexandraMoldovan95/noteOrganizer" class="btn btn-ghost" target="_blank" rel="noopener">View on GitHub</a>
       </div>
@@ -58,40 +61,61 @@
       <div class="facts-grid">
         <div class="fact-block">
           <h2>What it does</h2>
-          <p>Rich text (bold, italic, colours, headings, lists), tables you edit in place, a checklist under every note, notes that repeat on a schedule, a calendar that shows them, search/sort/group, a Trash you can restore from, full backups, and copy-paste share codes between copies of the app. Eight light/dark themes. An Android companion app is in progress, sharing the same eight themes and reading the same share codes and backups as the Windows app.</p>
+          <p>Formatted notes with tables and checklists, notes that come back on a schedule, a calendar and a Trash, in eight themes. Notes travel between computer and phone by share code or backup, never through a server.</p>
         </div>
         <div class="fact-block">
           <h2>My role</h2>
-          <p>Product decisions, every design and testing call, and three years of technical-support experience feeding directly into what the app protects against. Built in pair-programming with an AI coding agent (Claude Code): I decide what it does, test every change by hand on the packaged app, and approve it before it merges.</p>
+          <p>Product owner, designer and tester. I chose every feature, wrote the rules for Claude Code, the AI agent that wrote most of the code, and released nothing I hadn't tested myself.</p>
         </div>
         <div class="fact-block">
-          <h2>Quality</h2>
-          <p>~5,000 automated checks across 9 GUI suites and 8 unit suites, <a href="https://github.com/AlexandraMoldovan95/noteOrganizer/actions/workflows/tests.yml" target="_blank" rel="noopener">run in CI on both Windows and Linux</a>. <a href="https://github.com/AlexandraMoldovan95/noteOrganizer/blob/main/tools/mutants.json" target="_blank" rel="noopener">1,476 mutants</a> (fixes deliberately removed to prove a check actually fails without them) and <a href="https://github.com/AlexandraMoldovan95/noteOrganizer/blob/main/qa/NoteOrganizer_TestPlan.xlsx" target="_blank" rel="noopener">996 manual test cases</a>, all passed: 701 by hand on the packaged app and 295 by the scripted suites. Every colour pair in all eight themes is measured against WCAG AA; CI fails on any that isn't. The Android companion has its own suite: about 1,100 unit tests and roughly 679 checks walked by hand on an emulator.</p>
+          <h2>Result</h2>
+          <p>996 test cases, all passed, 701 of them checked by me by hand.</p>
         </div>
         <div class="fact-block">
           <h2>Status</h2>
-          <p>The Windows app is at 1.0.1 and in the Microsoft Store for every version of Windows 11 - the site, demo and source are all public too. The Android companion (v0.15.2) is public as well, but not yet on Google Play. Both live links are browser recreations of the interface; the real apps are a Windows program in Python/Tkinter and an Android app in Kotlin that a browser can't run - though a share code moves a note between the two demos just like it does between the real apps.</p>
+          <p>Windows: in the Microsoft Store. Android: in testing before Google Play. The code of both is public.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="prose">
+  <section class="case-study" id="case-study">
     <div class="wrap">
       <div class="section-head">
-        <h2>Why this exists</h2>
-        <blockquote style="border-left:3px solid var(--accent); padding-left:16px; margin:0 0 20px; color:var(--text-muted); font-style:italic;">
-          Everyone takes notes, whatever they do. I spent years in support, and I saw how much time is lost when notes are short or scattered.
-        </blockquote>
+        <h2>A notebook you don't have to worry about</h2>
         <p>
-          I wanted a simple, dependable place for notes that works offline and
-          keeps the data on the user's own machine - no account to lose
-          access to, no server to go down, nothing phoned home. The interesting
-          part wasn't the note-taking itself; it was building the parts people
-          only notice when they fail: a delete you can always undo, an import
-          that never silently overwrites what you already had, and a save that
-          survives a slow machine, a mid-typing crash, or doing the same thing
-          twice.
+          Years in technical support showed me how much time is lost when notes are scattered or go
+          missing. So this app asks for nothing: no sign-up, no connection, no server. You open it,
+          and your notes are there.
+        </p>
+        <p>
+          The work went into the parts you only notice when they fail: a delete you can take back, a
+          safe default on every question that can't be undone, and themes measured so text never
+          fades into its background. Even the Settings page was redrawn, from a mock-up I made, once
+          its layout kept sending my eyes back and forth.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-study" id="learn-more">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>On the project site</h2>
+        <p>The site has the detail this page leaves out. Good places to start:</p>
+      </div>
+      <ul class="case-list">
+        <li><a href="https://note-organizer-8f7772.netlify.app/how-its-built.html" target="_blank" rel="noopener">How it's built</a>: how I steer an AI agent, from the rules it works by to the checks every change must pass, and the day one of its tests wrote over my own notebook.</li>
+        <li><a href="https://note-organizer-8f7772.netlify.app/testing.html" target="_blank" rel="noopener">How I test</a>: my test plan in practice, two of its cases, and <a href="https://note-organizer-8f7772.netlify.app/testing.html#bug-reports" target="_blank" rel="noopener">two bug reports in full</a>, from a frozen window to words hidden under a phone keyboard.</li>
+        <li><a href="https://note-organizer-8f7772.netlify.app/my-story.html" target="_blank" rel="noopener">My story</a>: where the idea came from and the choices behind it, told by me.</li>
+        <li><a href="https://note-organizer-8f7772.netlify.app/android.html" target="_blank" rel="noopener">The Android app</a>, plus demos of the <a href="https://note-organizer-8f7772.netlify.app/demo/" target="_blank" rel="noopener">desktop</a> and <a href="https://note-organizer-8f7772.netlify.app/android-demo/" target="_blank" rel="noopener">phone</a> versions that need no install.</li>
+      </ul>
+      <div class="case-step">
+        <p>
+          On GitHub: the <a href="https://github.com/AlexandraMoldovan95/noteOrganizer" target="_blank" rel="noopener">Windows app</a>,
+          the <a href="https://github.com/AlexandraMoldovan95/noteOrganizerForAndroid" target="_blank" rel="noopener">Android app</a>,
+          the <a href="https://github.com/AlexandraMoldovan95/noteOrganizer/blob/main/qa/NoteOrganizer_TestPlan.xlsx" target="_blank" rel="noopener">full test plan</a>
+          and the <a href="https://github.com/AlexandraMoldovan95/noteOrganizer/blob/main/CLAUDE.md" target="_blank" rel="noopener">rules file</a> the agent works by.
         </p>
       </div>
     </div>
@@ -99,70 +123,31 @@
 
   <section>
     <div class="wrap">
-      <div class="section-head"><h2>Highlights</h2></div>
-      <ul class="highlight-list">
-        <li><strong>A delete you can undo looks different from one you can't.</strong> Moving a note to the Trash is a quiet red; deleting it from the Trash for good is a dark red that asks first - and on anything irreversible, both Enter and Escape give the safe answer.</li>
-        <li><strong>Meaning carried by shape, not just colour.</strong> Save is the one filled button, the open tab stands taller, the current search match is boxed - checked against colour-blindness simulations, not just assumed to be readable.</li>
-        <li><strong>Nothing you type is lost to a wrong field.</strong> A date that can't be read, an import that overlaps what's already there, a note left half-written when you switch away - the app keeps what you wrote and asks, instead of guessing or discarding it.</li>
-        <li><strong>Fixes are proved, not just believed.</strong> Every bug fix gets a regression test, and a mutation runner deletes the fix from a throwaway copy of the code to confirm the test actually fails without it - 1,476 of those on file today.</li>
-        <li><strong>Speed measured, not assumed.</strong> With 5,000 notes the app starts in about two seconds and saves a note in about 42ms - benchmarked, with the pre-optimization numbers kept on record for comparison.</li>
-        <li><strong>Cross-platform by share code, not by account.</strong> A note, or a full backup, moves between the Windows app and the Android companion as a plain share code - no server, no account, no sync service sitting in between - and it's the desktop app's own code that reads an Android export back in, not a format the two just happen to agree on.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="prose">
-    <div class="wrap">
       <div class="section-head">
-        <h2>How it's tested</h2>
+        <h2>How it's built</h2>
         <p>
-          The QA work is public on the project site, next to the live demo.
-          <a href="https://note-organizer-8f7772.netlify.app/testing" target="_blank" rel="noopener">How it's tested</a>
-          shows how I use the 996-case manual test plan, what only a person can judge, and four
-          cases written out in the plan's template.
-          <a href="https://note-organizer-8f7772.netlify.app/bug-reports" target="_blank" rel="noopener">Bug reports</a>
-          lists bugs my manual testing found, three of them written out in full as examples of the
-          report format; every one is recorded in the test plan, in the case that found it.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <section class="prose">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>How it was built</h2>
-        <p>
-          Python 3.13 and Tkinter, with exactly one runtime dependency
-          (Pillow, for image previews) - plain local JSON files for storage,
-          no database. The code is split into a <code>core/</code> data layer
-          that is never allowed to import Tkinter, and a set of UI mixins
-          built on top of it; every dropdown and dialog is hand-built rather
-          than relying on the OS's own, except for the five places (opening a
-          file, saving an export) where the OS picker is genuinely better. The
-          project's own working agreement with its AI coding agent - what
-          runs without asking, what always needs a human decision, and why -
-          is public on the <a href="https://note-organizer-8f7772.netlify.app/how-its-built.html" target="_blank" rel="noopener">project site</a>.
-        </p>
-        <p>
-          The Android companion is a separate app, written in Kotlin, with its
-          own repository and its own test suite - kept interoperable with the
-          desktop app only through a shared share-code and backup format, never
-          through a server. Its source is public at
-          <a href="https://github.com/AlexandraMoldovan95/noteOrganizerForAndroid" target="_blank" rel="noopener">noteOrganizerForAndroid</a>,
-          and there's a dedicated
-          <a href="https://note-organizer-8f7772.netlify.app/android-demo/" target="_blank" rel="noopener">Android demo</a>
-          you can try in the browser, right alongside the desktop one.
+          Python and Tkinter on Windows, Kotlin and Jetpack Compose on Android. Both read the same
+          plain files instead of a database, which is what lets a note move from one to the other.
         </p>
       </div>
       <div class="stack-row">
         <span class="chip">Python</span>
         <span class="chip">Tkinter</span>
-        <span class="chip">Pillow</span>
-        <span class="chip">Local JSON storage</span>
-        <span class="chip">PyInstaller</span>
         <span class="chip">Kotlin</span>
+        <span class="chip">Jetpack Compose</span>
+        <span class="chip">Local JSON files</span>
+        <span class="chip">GitHub Actions</span>
       </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head"><h2>What I'd do next</h2></div>
+      <ul class="case-list">
+        <li>Bring the Android version to Google Play.</li>
+        <li>Put the app in front of real users, including someone colour-blind; until now the themes have been checked only with simulations.</li>
+      </ul>
     </div>
   </section>
 
