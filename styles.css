@@ -692,6 +692,21 @@ main > .wrap, .tab-panel { padding-top: 0; }
   background: var(--surface-2);
 }
 .detail-media img { width: 100%; height: auto; display: block; }
+/* Two pictures of one app, side by side at the same height (Note Organizer: the Windows window and the
+   Android phone). No shared frame, which made the two look like one screen: each picture has its own
+   (the same border and shadow as the other app pictures; the phone with rounder corners), with space
+   between them. The column widths follow the pictures' proportions (1400×1022 and 540×1200), so both end
+   on the same line; on a narrow screen the phone goes under the window, smaller and centred. */
+.detail-media.media-pair {
+  display: grid; grid-template-columns: 3.03fr 1fr; gap: 22px; align-items: start;   /* 3.03: the proportions, less the two borders */
+  background: none; border: 0; box-shadow: none; border-radius: 0; overflow: visible;
+}
+.media-pair > div { overflow: hidden; border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow); background: var(--surface-2); }
+.media-pair > .media-phone { border-radius: 28px; }
+@media (max-width: 560px) {
+  .detail-media.media-pair { grid-template-columns: 1fr; gap: 16px; }
+  .media-pair > .media-phone { justify-self: center; width: 52%; }
+}
 
 /* App pictures that follow the theme: each has a light file (.shot-light) and a dark one
    (.shot-dark). Only the one that doesn't match is hidden (whatever display the picture

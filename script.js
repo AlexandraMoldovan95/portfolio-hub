@@ -41,8 +41,10 @@
   // large in a <dialog>, over a dark backdrop, with its caption and a link to the full-size file.
   // Esc, the close button or a click beside the picture closes it, and focus goes back to the
   // button. The light and dark versions of a picture share one button: it opens the one shown.
+  // A frame with two pictures side by side (.media-pair: Note Organizer's window and phone) is two
+  // frames, one per picture, so each keeps its own light/dark pair and its own button.
   function initZoom() {
-    var frames = Array.prototype.slice.call(document.querySelectorAll('.detail-media, .case-figure'))
+    var frames = Array.prototype.slice.call(document.querySelectorAll('.detail-media:not(.media-pair), .media-pair > div, .case-figure'))
       .filter(function (f) { return f.querySelector('img'); });
     if (!frames.length || typeof HTMLDialogElement !== 'function') return;
 
