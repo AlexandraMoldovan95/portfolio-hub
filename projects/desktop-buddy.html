@@ -4,19 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Desktop Buddy - Alexandra Moldovan</title>
-<meta name="description" content="A Windows app that records only the app being tested and cuts the run into short clips, tested like a QA project with written test cases and a bug log.">
+<meta name="description" content="A friendly Windows desktop helper: a focus timer, notes with reminders, a clipboard history that skips passwords, screenshots you can draw on and a one-app recorder. Tested like a QA project.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Alexandra Moldovan - Portfolio">
 <meta property="og:url" content="https://alexandra-moldovan.netlify.app/projects/desktop-buddy.html">
 <meta property="og:title" content="Desktop Buddy - Alexandra Moldovan">
-<meta property="og:description" content="A Windows app that records only the app being tested and cuts the run into short clips, tested like a QA project with written test cases and a bug log.">
+<meta property="og:description" content="A friendly Windows desktop helper: a focus timer, notes with reminders, a clipboard history that skips passwords, screenshots you can draw on and a one-app recorder. Tested like a QA project.">
 <meta property="og:image" content="https://desktop-buddy-demo.netlify.app/media/og-cover.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Desktop Buddy's round purple buddy with a red recording dot, on a blue background">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Desktop Buddy - Alexandra Moldovan">
-<meta name="twitter:description" content="A Windows app that records only the app being tested and cuts the run into short clips, tested like a QA project with written test cases and a bug log.">
+<meta name="twitter:description" content="A friendly Windows desktop helper: a focus timer, notes with reminders, a clipboard history that skips passwords, screenshots you can draw on and a one-app recorder. Tested like a QA project.">
 <meta name="twitter:image" content="https://desktop-buddy-demo.netlify.app/media/og-cover.jpg">
 <meta name="twitter:image:alt" content="Desktop Buddy's round purple buddy with a red recording dot, on a blue background">
 <link rel="canonical" href="https://alexandra-moldovan.netlify.app/projects/desktop-buddy.html">
@@ -45,7 +45,7 @@
       <a href="../index.html#portfolio" class="back-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Back to portfolio</a>
       <div class="eyebrow">Windows app · Electron · Desktop assistant</div>
       <h1>Desktop Buddy</h1>
-      <p class="detail-pitch">A Windows app that records only the app you are testing, starts and stops by itself, and turns the run into short MP4 clips. I built it to film AI agents testing my own apps, and I tested it like a QA project, with written test cases and a bug log. Try the playable demo in your browser.</p>
+      <p class="detail-pitch">A friendly helper that lives on your Windows desktop: a small round buddy that opens your everyday tools with one click. It times your focus sessions and shows your progress, keeps notes with checklists and reminders, remembers what you copied but skips passwords, and takes screenshots you can draw on. It can also record a single app by itself and cut the recording into short clips. It works offline, and I tested it like a QA project, with written test cases and a bug log. Try the playable demo in your browser.</p>
       <div class="detail-actions">
         <a href="https://desktop-buddy-demo.netlify.app/" class="btn btn-accent" target="_blank" rel="noopener">Visit the project site</a>
         <a href="https://desktop-buddy-demo.netlify.app/#demo" class="btn btn-ghost" target="_blank" rel="noopener">Try the demo</a>
@@ -59,7 +59,7 @@
       <div class="facts-grid">
         <div class="fact-block">
           <h2>What it does</h2>
-          <p>Records one app window, joins its restarts into one file, and lets you mark good moments and cut them into clips. It also has a focus timer, notes with reminders, a clipboard history that skips passwords, and screenshots you can draw on.</p>
+          <p>A focus timer with statistics, notes with checklists and reminders, a clipboard history that skips passwords, screenshots you can draw on or blur, and a recorder that films one app window and cuts it into clips. A simple mode and a short tour help first-time users.</p>
         </div>
         <div class="fact-block">
           <h2>My role</h2>
@@ -80,16 +80,23 @@
   <section class="case-study" id="case-study">
     <div class="wrap">
       <div class="section-head">
-        <h2>A buddy that films your tests</h2>
+        <h2>A buddy for your workday</h2>
         <p>
-          When an AI agent tests one of my apps, I want a video of what it did. A normal screen
-          recorder films the whole screen and keeps going when nothing happens. Desktop Buddy waits
-          for the app's window, records only that window, and can pause while nothing moves. You
-          mark the good moments with one click and cut them into clips or a short movie.
+          Desktop Buddy is a small round face that sits on your desktop. Click it and a panel opens
+          with everyday tools: a focus timer with statistics for the last 30 days, notes with
+          checklists and reminders, a history of what you copied (passwords and keys are skipped),
+          and screenshots you can mark up with boxes, circles, sticky notes or blur. The buddy grows
+          as you work: focused minutes unlock 27 shapes and 72 rewards.
         </p>
         <p>
-          It is also a small companion: a round face that sits on your desktop and grows as you
-          work, with a focus timer, notes and reminders close at hand.
+          It also films tests. When an AI agent tests one of my apps, I want a video of what it did.
+          A normal screen recorder films the whole screen and keeps going when nothing happens.
+          Desktop Buddy waits for the app's window, records only that window, and can pause while
+          nothing moves. You mark the good moments with one click and cut them into clips or a short movie.
+        </p>
+        <p>
+          It works offline and runs on a modest PC, and a simple mode with a short first-run tour
+          helps people who have never used it.
         </p>
       </div>
     </div>
@@ -103,7 +110,8 @@
           An app that records other windows and saves your notes can lose data in ways a quick
           click-through never shows. So I wrote the test cases down, ran them, and logged every bug
           with steps to reproduce it. The test cases are in
-          <a href="https://github.com/AlexandraMoldovan95/desktop-buddy/blob/main/docs/qa/Desktop-Buddy-Test-Cases.xlsx" target="_blank" rel="noopener">a QA workbook</a>,
+          <a href="https://github.com/AlexandraMoldovan95/desktop-buddy/blob/main/docs/qa/Desktop-Buddy-Test-Cases.xlsx" target="_blank" rel="noopener">a QA workbook</a>
+          (an Excel file: on GitHub, click “View raw” to download it),
           some run by hand on Windows and some automated, and all of them passed.
         </p>
       </div>
