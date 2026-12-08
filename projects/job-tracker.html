@@ -45,7 +45,7 @@
       <a href="../index.html#portfolio" class="back-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Back to portfolio</a>
       <div class="eyebrow">Web app · Supabase · Security testing</div>
       <h1>Job Tracker</h1>
-      <p class="detail-pitch">Track the companies you apply to, where each application stands, and your resume versions. Each account sees only its own data, and I tested that from the outside: a second account couldn't read, change or delete anything in mine. Try it without an account: the "Login demo" button opens it with sample data.</p>
+      <p class="detail-pitch">Track the companies you apply to, where each application stands, your interviews, and a resume for each kind of job. Each account sees only its own data, and I tested that from the outside: a second account couldn't read, change or delete anything in mine. Try it without an account: the "Login demo" button opens it with sample data.</p>
       <div class="detail-actions">
         <a href="https://job-tracker-69cc42.netlify.app/" class="btn btn-accent" target="_blank" rel="noopener">Open the app</a>
         <a href="https://github.com/AlexandraMoldovan95/job-tracker" class="btn btn-ghost" target="_blank" rel="noopener">View on GitHub</a>
@@ -59,7 +59,7 @@
       <div class="facts-grid">
         <div class="fact-block">
           <h2>What it does</h2>
-          <p>Companies, applications and where each one stands, a dashboard, resume versions you can export, and a button that deletes your account with everything in it.</p>
+          <p>Companies and applications, interviews grouped into hiring processes, a dashboard, resumes in three formats that print as real CVs, and a button that deletes your account with everything in it.</p>
         </div>
         <div class="fact-block">
           <h2>My role</h2>
@@ -126,6 +126,8 @@
           <li>An AI code review I asked for found a gap in the database rules: an application could be attached to another person's company. The rule now checks that the company is yours. I checked the new rule by reading it; it still needs a test with two accounts.</li>
           <li>Writing the unit tests found a small bug: a resume named only with spaces was exported with no file name.</li>
           <li>A click outside a form closed it and could throw away what you had typed. Now the form stays open, and unsaved changes are marked.</li>
+          <li>Checking a resume's PDF found that the name was written last in its text, after the sections, so software that reads resumes would have seen it last. It comes first now.</li>
+          <li>An AI code review of the new parts found that a double click on Save could add the same row twice. It's fixed in every form, not only the new ones.</li>
         </ul>
       </div>
     </div>
@@ -146,9 +148,10 @@
         <p>
           I started from a vaporwave style, with near-black purple, neon cyan and magenta, slanted
           buttons and old-TV scanlines. Then I toned it down for real data: fainter scanlines, a
-          smaller slant, outlined status badges and error messages that are easy to read. The
-          exported resume stays plain, because it goes to employers. Later came a daytime version
-          of the same look.
+          smaller slant, outlined status badges and error messages that are easy to read. Resumes
+          stay out of the neon, because they go to employers: they print as real A4 CVs, with a
+          photo, in two columns, or plain for the software some companies use to read them. Later
+          came a daytime version of the same look.
         </p>
       </div>
 
